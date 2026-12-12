@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050a1c">
-  <meta name="description" content="NTAV es un estudio independiente de videojuegos. Conoce nuestros proyectos ONE MORE STAR y VOLLY.">
-  <title>NTAV — Estudio independiente de videojuegos</title>
+  <meta name="description" content="NTAV es un estudio independiente que crea videojuegos y experiencias digitales con identidad propia, diseño intencional y atención al detalle.">
+  <title>NTAV — Independent Game & Digital Studio</title>
   <style>
     :root {
       color-scheme: dark;
@@ -76,15 +76,23 @@
     .project .status { margin-top:28px; color:#c5d4f4; font-size:12px; }
     .project-link { display:inline-flex; align-items:center; gap:8px; margin-top:18px; color:var(--cyan); font-size:13px; font-weight:700; }
     .project-link:hover { color:white; }
-    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
-    .about-grid p { color:var(--muted); margin-top:0; }
+    .about-intro { max-width:720px; color:var(--muted); font-size:17px; margin:18px 0 34px; }
+    .studio-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .studio-card { padding:25px; border:1px solid var(--line); border-radius:13px; background:linear-gradient(145deg,rgba(17,36,75,.62),rgba(7,15,35,.58)); }
+    .studio-card .number { color:var(--cyan); font-size:11px; letter-spacing:.2em; font-weight:800; }
+    .studio-card h3 { margin:12px 0 8px; font-size:21px; letter-spacing:-.03em; }
+    .studio-card p { color:var(--muted); margin:0; font-size:14px; }
+    .values { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:16px; }
+    .value { padding:17px; border-top:1px solid rgba(37,215,255,.35); background:rgba(10,20,48,.48); }
+    .value strong { display:block; font-size:14px; margin-bottom:5px; }
+    .value span { display:block; color:var(--muted); font-size:12px; line-height:1.5; }
     .contact { background:linear-gradient(120deg, rgba(0,110,255,.12), transparent 70%); border:1px solid var(--line); border-radius:14px; padding:30px; }
     .contact p { color:var(--muted); }
     footer { padding:28px 0 40px; display:flex; justify-content:space-between; gap:16px; color:var(--muted); font-size:12px; }
     @media(max-width:700px) {
       nav { gap:13px; font-size:12px; }
       .hero { min-height:500px; padding:60px 0 75px; }
-      .projects, .about-grid { grid-template-columns:1fr; }
+      .projects, .studio-grid { grid-template-columns:1fr; } .values { grid-template-columns:repeat(2,minmax(0,1fr)); }
       .section-head { display:block; }
       .section-note { margin-top:12px; }
       footer { flex-direction:column; }
@@ -136,9 +144,26 @@
       </section>
 
       <section id="estudio">
-        <div class="about-grid">
-          <div><div class="eyebrow">Quiénes somos</div><h2>Un estudio en construcción.</h2></div>
-          <div><p>NTAV es un estudio independiente que nace de las ganas de aprender, experimentar y transformar ideas en videojuegos.</p><p>Estamos construyendo nuestros primeros proyectos y compartiendo el proceso paso a paso.</p></div>
+        <div class="eyebrow">La identidad detrás de cada proyecto</div>
+        <h2>Ideas distintas.<br><span style="color:var(--cyan)">Una misma visión.</span></h2>
+        <p class="about-intro">NTAV es un estudio independiente de videojuegos y productos digitales. Nacemos de la curiosidad por crear, la libertad de explorar ideas diferentes y la convicción de que cada detalle puede mejorar una experiencia. Estamos en una etapa temprana y construimos cada proyecto paso a paso, con ambición y transparencia.</p>
+        <div class="studio-grid">
+          <article class="studio-card">
+            <div class="number">01 / MISIÓN</div>
+            <h3>Convertir ideas en experiencias.</h3>
+            <p>Diseñar y desarrollar videojuegos y productos digitales originales, accesibles y bien construidos, donde la creatividad tenga un propósito y la tecnología esté al servicio de las personas.</p>
+          </article>
+          <article class="studio-card">
+            <div class="number">02 / VISIÓN</div>
+            <h3>Crecer creando cosas memorables.</h3>
+            <p>Construir un estudio independiente reconocido por su identidad, calidad y capacidad de explorar diferentes formas de jugar, aprender e interactuar con el mundo digital.</p>
+          </article>
+        </div>
+        <div class="values" aria-label="Principios de NTAV">
+          <div class="value"><strong>Curiosidad</strong><span>Hacer preguntas y explorar ideas nuevas.</span></div>
+          <div class="value"><strong>Intención</strong><span>Cada función y detalle debe tener un propósito.</span></div>
+          <div class="value"><strong>Calidad</strong><span>Probar, corregir y mejorar antes de dar algo por terminado.</span></div>
+          <div class="value"><strong>Honestidad</strong><span>Comunicar con claridad qué estamos creando y en qué etapa estamos.</span></div>
         </div>
       </section>
 
