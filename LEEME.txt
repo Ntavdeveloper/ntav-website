@@ -1,0 +1,9 @@
+NTAV — Sitio web temporal
+
+Cómo verlo:
+1. Extrae el ZIP.
+2. Abre index.html con Chrome, Edge o Firefox.
+
+Cómo publicarlo:
+Puedes subir index.html a un servicio de hosting estático, por ejemplo GitHub Pages.
+El sitio es una primera versión temporal; no incluye formularios ni enlaces de tienda todavía.
