@@ -74,6 +74,8 @@
     .project h3 { font-size:30px; line-height:1.1; margin:16px 0 8px; letter-spacing:-.04em; }
     .project p { color:var(--muted); max-width:390px; margin:0; }
     .project .status { margin-top:28px; color:#c5d4f4; font-size:12px; }
+    .project-link { display:inline-flex; align-items:center; gap:8px; margin-top:18px; color:var(--cyan); font-size:13px; font-weight:700; }
+    .project-link:hover { color:white; }
     .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
     .about-grid p { color:var(--muted); margin-top:0; }
     .contact { background:linear-gradient(120deg, rgba(0,110,255,.12), transparent 70%); border:1px solid var(--line); border-radius:14px; padding:30px; }
@@ -123,12 +125,12 @@
           <article class="project">
             <div class="project-art project-art-image" aria-label="Logotipo original de ONE MORE STAR"><img src="assets/one-more-star.webp" alt="Emblema dorado de ONE MORE STAR" loading="lazy" decoding="async"></div>
             <div class="project-copy"><div class="tag">Proyecto · 01 / Universo incremental</div><h3>ONE MORE STAR</h3><p>Una experiencia incremental sobre la curiosidad, el paso del tiempo y el deseo de descubrir qué hay más allá del cielo.</p></div>
-            <div class="status">En desarrollo</div>
+            <div><div class="status">En desarrollo</div><a class="project-link" href="one-more-star.html">Descubrir proyecto <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="project">
             <div class="project-art project-art-image" aria-label="Logotipo original de VOLLY"><img src="assets/volly.webp" alt="Logotipo azul y blanco de VOLLY" loading="lazy" decoding="async"></div>
             <div class="project-copy"><div class="tag">Proyecto · 02 / Deporte</div><h3>VOLLY</h3><p>Un proyecto inspirado en el voleibol: intensidad, estrategia y pasión por cada punto.</p></div>
-            <div class="status">En desarrollo</div>
+            <div><div class="status">En desarrollo</div><a class="project-link" href="volly.html">Descubrir proyecto <span aria-hidden="true">↗</span></a></div>
           </article>
         </div>
       </section>
