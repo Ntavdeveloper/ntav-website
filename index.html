@@ -48,6 +48,21 @@
     .section-head { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:28px; }
     h2 { font-size:clamp(30px, 5vw, 44px); letter-spacing:-.045em; margin:8px 0 0; }
     .section-note { color:var(--muted); max-width:340px; font-size:14px; }
+
+    .project { min-height:360px; padding:26px; }
+    .project-art { min-height:150px; display:grid; place-items:center; margin:-4px 0 18px; position:relative; z-index:1; }
+    .project-art svg { width:min(100%,240px); height:145px; overflow:visible; }
+    .project-copy { position:relative; z-index:1; }
+    .project h3 { font-size:27px; letter-spacing:.01em; }
+    .project .status { display:flex; align-items:center; gap:8px; }
+    .project .status:before { content:""; width:7px; height:7px; border-radius:50%; background:#45d6a5; box-shadow:0 0 12px #45d6a5; }
+    .brand-mark { border-radius:0; }
+    .hero { position:relative; }
+    .hero:after { content:""; position:absolute; width:280px; height:280px; right:4%; top:28%; border:1px solid rgba(37,215,255,.10); border-radius:50%; box-shadow:0 0 0 34px rgba(37,215,255,.025),0 0 0 68px rgba(37,215,255,.018); pointer-events:none; }
+    .hero > * { position:relative; z-index:1; }
+    .project:hover { transform:translateY(-4px); border-color:rgba(37,215,255,.38); transition:transform .25s ease,border-color .25s ease; }
+    @media(max-width:700px) { .hero:after { width:180px; height:180px; right:-4%; top:38%; } .project { min-height:330px; } }
+
     .projects { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; }
     .project { min-height:260px; padding:28px; border:1px solid var(--line); border-radius:14px; background:linear-gradient(145deg, rgba(17,36,75,.9), rgba(7,15,35,.9)); display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; position:relative; }
     .project:after { content:""; position:absolute; width:210px; height:210px; border:1px solid rgba(37,215,255,.15); border-radius:50%; right:-95px; top:-100px; box-shadow:0 0 0 24px rgba(37,215,255,.025),0 0 0 48px rgba(37,215,255,.02); }
@@ -102,11 +117,37 @@
         </div>
         <div class="projects">
           <article class="project">
-            <div><div class="tag">Proyecto · 01</div><h3>ONE MORE STAR</h3><p>Una aventura incremental sobre el paso del tiempo, la curiosidad y una vida mirando las estrellas.</p></div>
+            <div class="project-art" aria-label="Emblema de ONE MORE STAR">
+              <svg viewBox="0 0 260 160" role="img" aria-labelledby="oms-title">
+                <title id="oms-title">ONE MORE STAR: estrella y órbita</title>
+                <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2bd"/><stop offset="1" stop-color="#d9a94e"/></linearGradient><linearGradient id="planet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#365a9d"/><stop offset="1" stop-color="#101a3a"/></linearGradient></defs>
+                <path d="M25 104 C57 10 196 5 236 83 C196 45 89 35 25 104Z" fill="none" stroke="url(#gold)" stroke-width="2.4" opacity=".9"/>
+                <path d="M35 119 Q130 160 225 112" fill="none" stroke="#668bc8" stroke-width="1.4" opacity=".65"/>
+                <path d="M130 13 L137 48 L166 58 L137 67 L130 101 L122 67 L94 58 L122 48Z" fill="url(#gold)"/>
+                <circle cx="130" cy="58" r="5" fill="#fff9dc"/>
+                <path d="M42 116 Q130 92 218 116 Q184 151 130 151 Q76 151 42 116Z" fill="url(#planet)" stroke="#6d8bc1" stroke-width="1"/>
+                <path d="M57 119 Q130 100 203 119" fill="none" stroke="#a7c8ff" stroke-width="2" opacity=".55"/>
+                <g fill="#f7e7bd"><circle cx="55" cy="34" r="2"/><circle cx="202" cy="28" r="1.8"/><circle cx="218" cy="65" r="1.3"/><circle cx="78" cy="72" r="1.2"/></g>
+              </svg>
+            </div>
+            <div class="project-copy"><div class="tag">Proyecto · 01 / Universo incremental</div><h3>ONE MORE STAR</h3><p>Una experiencia incremental sobre la curiosidad, el paso del tiempo y el deseo de descubrir qué hay más allá del cielo.</p></div>
             <div class="status">En desarrollo</div>
           </article>
           <article class="project">
-            <div><div class="tag">Proyecto · 02</div><h3>VOLLY</h3><p>Un proyecto inspirado en el voleibol, construido alrededor de la pasión por este deporte.</p></div>
+            <div class="project-art" aria-label="Emblema de VOLLY">
+              <svg viewBox="0 0 260 160" role="img" aria-labelledby="volly-title">
+                <title id="volly-title">VOLLY: balón de voleibol en movimiento</title>
+                <defs><linearGradient id="ballblue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#50dcff"/><stop offset=".55" stop-color="#168cff"/><stop offset="1" stop-color="#1742a5"/></linearGradient></defs>
+                <path d="M30 105 C50 18 200 8 232 82" fill="none" stroke="#168cff" stroke-width="5" stroke-linecap="round"/>
+                <path d="M27 116 C80 145 183 144 235 91" fill="none" stroke="#25d7ff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+                <circle cx="130" cy="77" r="48" fill="#f5f8ff"/>
+                <path d="M130 29 C111 49 106 71 115 93 C123 112 139 121 154 123" fill="none" stroke="url(#ballblue)" stroke-width="13" stroke-linecap="round"/>
+                <path d="M88 55 C111 61 130 77 140 100 C146 113 148 125 145 130" fill="none" stroke="#168cff" stroke-width="12" stroke-linecap="round"/>
+                <path d="M174 43 C156 57 139 62 119 58 C105 55 94 48 87 40" fill="none" stroke="#1742a5" stroke-width="12" stroke-linecap="round"/>
+                <path d="M178 92 C158 84 139 86 123 99 C112 108 106 121 106 132" fill="none" stroke="#25d7ff" stroke-width="10" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-copy"><div class="tag">Proyecto · 02 / Deporte</div><h3>VOLLY</h3><p>Un proyecto inspirado en el voleibol: intensidad, estrategia y pasión por cada punto.</p></div>
             <div class="status">En desarrollo</div>
           </article>
         </div>
