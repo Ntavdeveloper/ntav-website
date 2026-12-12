@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="NTAV">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#bcd3ff"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4aa3ff"/>
+      <stop offset="1" stop-color="#167cff"/>
+    </linearGradient>
+    <linearGradient id="c" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0b4fd6"/>
+      <stop offset="1" stop-color="#35d9ff"/>
+    </linearGradient>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#35d9ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#35d9ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(6 0) skewX(-8)">
+    <path d="M14 98V34l20-12v76z" fill="url(#a)"/>
+    <path d="M34 22l22 0 38 76H72z" fill="url(#b)"/>
+    <path d="M76 98V50l20-12v60z" fill="url(#c)"/>
+  </g>
+  <circle cx="100" cy="20" r="18" fill="url(#g)"/>
+  <path d="M100 6c.9 8 4.6 12.1 13 14-8.400 1.900-12.100 6-13 14-.9-8-4.600-12.100-13-14 8.400-1.900 12.100-6 13-14z" fill="#35d9ff"/>
+</svg>
