@@ -14,8 +14,10 @@ Los comentarios se envían como **pendientes** y solo se muestran cuando se apru
 Supabase → Table Editor → `comments` → marcar `approved`.
 La URL y la clave `publishable` están al inicio de `assets/site.js` (son públicas por diseño; la seguridad la dan las reglas de `setup.sql`). Nunca pongas aquí la clave `secret` ni `service_role`.
 
-## Activar la descarga
-En cada página de juego, el botón "Google Play" de la sección `#descarga` está desactivado (`aria-disabled="true"`). Al publicar el juego, reemplaza `href="#"` por el enlace de Play Store y quita `aria-disabled`.
+## Descargas (APK)
+Los APK de prueba están en la Release `juegos-v1` de este repo y los botones de `#descarga` apuntan a ellos.
+Para actualizar un APK: sube el nuevo archivo a la Release (o crea `juegos-v2`) y cambia el enlace en la página del juego.
+Cuando el juego salga en Google Play, activa el botón "Google Play" (quita `aria-disabled` y pon el enlace de la tienda).
 
 ## Añadir un proyecto a "Próximamente"
 Edita las tarjetas `.soon-card` de `index.html`.
