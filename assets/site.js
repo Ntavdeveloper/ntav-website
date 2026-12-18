@@ -60,6 +60,7 @@
     const show = i => {
       idx = (i + shots.length) % shots.length;
       const src = $('img', shots[idx]);
+      dlg.classList.toggle('wide', !!shots[idx].closest('.gallery-wide'));
       big.src = src.currentSrc || src.src;
       big.alt = src.alt;
     };

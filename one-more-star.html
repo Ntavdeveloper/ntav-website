@@ -8,18 +8,18 @@
 <meta name="description" content="ONE MORE STAR: un juego incremental de exploración espacial para Android. Una estrella más, un descubrimiento más, una pregunta más.">
 <meta property="og:title" content="ONE MORE STAR">
 <meta property="og:description" content="Una estrella más. Un descubrimiento más. Una pregunta más. Un juego de NTAV.">
-<meta property="og:image" content="assets/shots/oms/montana.webp">
-<link rel="icon" href="assets/logos/one-more-star.svg" type="image/svg+xml">
+<meta property="og:image" content="assets/shots/oms/montana.webp?v=4">
+<link rel="icon" href="assets/logos/one-more-star.svg?v=4" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body class="theme-oms">
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg" alt=""><span>NTAV</span></a>
+    <a class="brand" href="index.html" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg?v=4" alt=""><span>NTAV</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
       <a href="#trailer">Tráiler</a>
@@ -39,56 +39,47 @@
       <a class="back-link" href="index.html#juegos">← Todos los juegos</a>
       <div class="game-hero-inner">
         <div class="game-hero-copy">
-          <h1 class="oms-title"><span class="oms-logo"><img src="assets/logos/one-more-star.svg" alt="" width="80" height="80"><span class="oms-wordmark">ONE MORE STAR</span></span><span class="oms-tag">Una estrella más. Un descubrimiento más. Una pregunta más.</span></h1>
+          <h1 class="oms-title"><span class="oms-logo"><img src="assets/logos/one-more-star.svg?v=4" alt="" width="64" height="64"><span class="oms-wordmark">ONE MORE STAR</span></span><span class="oms-tag">Una estrella más. Un descubrimiento más. Una pregunta más.</span></h1>
           <p class="lead">Empieza con una mirada al cielo desde la ventana de tu infancia y crece hasta convertirse en un viaje de diez capítulos por la historia de la astronomía y de una vida.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#descarga">Descargar para Android</a>
-            <a class="btn" href="#trailer">Ver el tráiler</a>
+            <a class="btn" href="#capturas">Ver capturas</a>
           </div>
           <ul class="game-facts"><li>Pixel art</li><li>Español e inglés</li><li>Se juega sin conexión</li></ul>
         </div>
-        <div class="game-hero-shot"><img src="assets/shots/oms/infancia.webp" alt="La habitación de la infancia, mirando por la ventana" width="540" height="960"></div>
+        <div class="hero-media" id="trailer">
+          <video controls playsinline preload="none" poster="assets/video/one-more-star-trailer-16x9.webp?v=4" width="1280" height="720" aria-label="Tráiler de ONE MORE STAR">
+            <source src="assets/video/one-more-star-trailer-16x9.mp4?v=4" type="video/mp4">
+            Tu navegador no puede reproducir el video. <a href="assets/video/one-more-star-trailer-16x9.mp4?v=4">Descárgalo aquí</a>.
+          </video>
+        </div>
       </div>
     </div>
   </section>
 
   <div class="container">
     <section class="section">
-      <h2>Mirar el cielo, aprender de él y volver a mirar</h2>
-      <div class="traits">
-        <article class="trait"><h3>Cada mirada cuenta</h3><p>Observa el cielo para reunir datos, conviértelos en conocimiento y mejora tus instrumentos, desde un telescopio de segunda mano hasta observatorios cada vez más grandes.</p></article>
-        <article class="trait"><h3>Investigaciones y fenómenos</h3><p>Proyectos de investigación, estrellas sin nombre y fenómenos fugaces que cruzan el cielo y que puedes atrapar con un toque.</p></article>
-        <article class="trait"><h3>Una vida entre estrellas</h3><p>Una historia por capítulos, con la fecha y la edad del protagonista, diálogos con quienes lo acompañan y un diario que se va llenando.</p></article>
-      </div>
-    </section>
-
-    <section class="section" id="trailer">
-      <div class="trailer">
-        <div class="trailer-copy">
-          <h2>Tráiler</h2>
-          <p>Una vida mirando el cielo, de la ventana de la infancia a la estación orbital, en menos de un minuto.</p>
-        </div>
-        <div class="trailer-frame">
-          <video controls playsinline preload="none" poster="assets/video/one-more-star-trailer-poster.webp" width="720" height="1280" aria-label="Tráiler de ONE MORE STAR">
-            <source src="assets/video/one-more-star-trailer.mp4" type="video/mp4">
-            Tu navegador no puede reproducir el video. <a href="assets/video/one-more-star-trailer.mp4">Descárgalo aquí</a>.
-          </video>
-        </div>
+      <div class="section-title"><h2>Mirar el cielo, aprender de él y volver a mirar</h2></div>
+      <div class="features">
+        <article class="feature"><h3>Cada mirada cuenta</h3><p>Observa el cielo para reunir datos, conviértelos en conocimiento y mejora tus instrumentos, desde un telescopio de segunda mano hasta una estación orbital.</p></article>
+        <article class="feature"><h3>Investigaciones y fenómenos</h3><p>Proyectos de investigación, estrellas sin nombre y fenómenos fugaces que cruzan el cielo y que puedes atrapar con un toque.</p></article>
+        <article class="feature"><h3>Una vida entre estrellas</h3><p>Una historia por capítulos, con la fecha y la edad del protagonista, cartas y diálogos con quienes lo acompañan.</p></article>
+        <article class="feature"><h3>Un diario que se llena</h3><p>Cada descubrimiento queda en tu diario, con su ficha y el momento de tu vida en que lo encontraste.</p></article>
       </div>
     </section>
 
     <section class="section" id="capturas">
-      <div class="section-head"><h2>Capturas</h2><p>Capturas reales del juego. Toca una para verla en grande.</p></div>
+      <div class="section-title"><h2>Capturas</h2><p>9 capturas reales del juego. Toca una para verla en grande.</p></div>
       <div class="gallery">
-        <button class="shot" type="button"><img src="assets/shots/oms/menu.webp" alt="Menú principal de ONE MORE STAR" loading="lazy" width="540" height="960"><span class="cap">Menú</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/quien.webp" alt="Pantalla para elegir quién mira el cielo" loading="lazy" width="540" height="960"><span class="cap">¿Quién mira el cielo?</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/prologo.webp" alt="Prólogo: alunizaje" loading="lazy" width="540" height="960"><span class="cap">Prólogo</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/abuela.webp" alt="Viendo el alunizaje en la tele con la abuela" loading="lazy" width="540" height="960"><span class="cap">Con la abuela</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/infancia.webp" alt="La habitación de la infancia" loading="lazy" width="540" height="960"><span class="cap">Infancia</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/club.webp" alt="Capítulo 3: el club de astronomía" loading="lazy" width="540" height="960"><span class="cap">El club de astronomía</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/montana.webp" alt="Capítulo 5: la montaña" loading="lazy" width="540" height="960"><span class="cap">La montaña</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/orbital.webp" alt="Capítulo 9: la estación orbital" loading="lazy" width="540" height="960"><span class="cap">La estación orbital</span></button>
-        <button class="shot" type="button"><img src="assets/shots/oms/tecnologia.webp" alt="Pantalla de tecnología" loading="lazy" width="540" height="960"><span class="cap">Tecnología</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/menu.webp?v=4" alt="Menú principal de ONE MORE STAR" loading="lazy" width="540" height="960"><span class="cap">Menú</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/quien.webp?v=4" alt="Pantalla para elegir quién mira el cielo" loading="lazy" width="540" height="960"><span class="cap">¿Quién mira el cielo?</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/prologo.webp?v=4" alt="Prólogo: alunizaje" loading="lazy" width="540" height="960"><span class="cap">Prólogo</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/abuela.webp?v=4" alt="Viendo el alunizaje en la tele con la abuela" loading="lazy" width="540" height="960"><span class="cap">Con la abuela</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/infancia.webp?v=4" alt="La habitación de la infancia" loading="lazy" width="540" height="960"><span class="cap">Infancia</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/club.webp?v=4" alt="Capítulo 3: el club de astronomía" loading="lazy" width="540" height="960"><span class="cap">El club de astronomía</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/montana.webp?v=4" alt="Capítulo 5: la montaña" loading="lazy" width="540" height="960"><span class="cap">La montaña</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/orbital.webp?v=4" alt="Capítulo 9: la estación orbital" loading="lazy" width="540" height="960"><span class="cap">La estación orbital</span></button>
+        <button class="shot" type="button"><img src="assets/shots/oms/tecnologia.webp?v=4" alt="Pantalla de tecnología" loading="lazy" width="540" height="960"><span class="cap">Tecnología</span></button>
       </div>
     </section>
 
@@ -100,9 +91,9 @@
           <p>Si algo falla, cuéntanoslo en las opiniones de abajo.</p>
         </div>
         <div class="download-side">
-          <a class="btn btn-primary" href="https://github.com/Ntavdeveloper/ntav-website/releases/download/juegos-v1/OneMoreStar-debug.apk" download rel="noopener"><span>Descargar APK</span><span class="btn-sub">70 MB</span></a>
+          <a class="btn btn-primary" href="https://github.com/Ntavdeveloper/ntav-website/releases/download/juegos-v2/OneMoreStar_1.0.8_prueba.apk" download rel="noopener"><span>Descargar APK</span><span class="btn-sub">70 MB</span></a>
           <a class="btn theme-btn-ghost" href="#" aria-disabled="true" tabindex="-1"><span>Google Play</span><span class="btn-sub">Próximamente</span></a>
-          <p class="note">Android, versión 1.0.6 de prueba.</p>
+          <p class="note">Android, versión 1.0.8 de prueba.</p>
           <details class="install-guide">
             <summary>Cómo instalarlo</summary>
             <ol>
@@ -117,7 +108,7 @@
     </section>
 
     <section class="section" id="opiniones">
-      <div class="section-head"><h2>¿Qué te parece ONE MORE STAR?</h2><p>Tu comentario nos ayuda a mejorar el juego. Lo publicamos después de revisarlo.</p></div>
+      <div class="section-title"><h2>¿Qué te parece ONE MORE STAR?</h2><p>Tu comentario nos ayuda a mejorar el juego. Lo publicamos después de revisarlo.</p></div>
       <div class="comments" data-comments="one-more-star">
         <form class="panel" novalidate>
           <h3>Deja tu comentario</h3>
@@ -139,8 +130,8 @@
 
 <footer class="container footer">
   <span>© <span data-year>2026</span> NTAV</span>
-  <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="prensa-one-more-star.html">Kit de prensa</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+  <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="prensa-one-more-star.html">Kit de prensa</a><a href="neon-grind.html">NEON GRIND</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v=4" defer></script>
 </body>
 </html>
