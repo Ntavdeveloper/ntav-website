@@ -21,6 +21,7 @@ Cuando el juego salga en Google Play, activa el botón "Google Play" (quita `ari
 
 ## Diseño
 - El inicio usa la paleta clara del estudio; cada página de juego usa los colores de su propio juego (`body.theme-volly`, `body.theme-oms`).
+- El inicio sigue el tema del dispositivo (claro u oscuro) con `prefers-color-scheme`; las páginas de juego siempre son oscuras.
 - Tipografía: Archivo (ancho variable) para todo y Pixelify Sans solo para ONE MORE STAR.
 
 ## Añadir un juego al inicio
