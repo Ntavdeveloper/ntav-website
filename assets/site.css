@@ -195,10 +195,35 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: 0; font-variation-sett
 .oms-logo img { width: 60px; height: 60px; }
 .oms-wordmark { font-family: var(--pixel); font-weight: 600; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1; letter-spacing: .03em; color: #fff4d6; }
 
-/* ---------- Inicio: próximamente ---------- */
-.next-up { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; margin-top: 16px; padding: 22px clamp(24px, 3.2vw, 40px); border: 2px dashed var(--line); border-radius: 20px; }
-.next-up p { font-weight: 600; font-size: 1.05rem; }
-.next-up p span { color: var(--muted); font-weight: 400; }
+/* ---------- Inicio: NEON GRIND (en desarrollo, solo texto) ----------
+   Colores de la noche del juego: violeta casi negro, rosa y cian de neón. */
+.neon {
+  --n-night: #0b0620; --n-pink: #ff3ea5; --n-cyan: #2de2e6;
+  display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 28px 56px;
+  margin-top: 16px; padding: clamp(28px, 4vw, 52px); border-radius: 20px;
+  background: var(--n-night); color: #ece6ff;
+  box-shadow: inset 0 0 0 1px rgba(255, 62, 165, .35);
+}
+.neon-head { display: grid; gap: 16px; align-content: start; justify-items: start; }
+.neon-title {
+  font-size: clamp(2.6rem, 5.4vw, 4.4rem); font-style: italic; font-weight: 900; line-height: .95;
+  font-variation-settings: 'wdth' 125; letter-spacing: .01em; color: #fff;
+  text-shadow: 0 0 2px #fff, 0 0 12px var(--n-pink), 0 0 28px rgba(255, 62, 165, .55);
+}
+.neon-status { padding: 4px 12px; border: 2px solid var(--n-cyan); border-radius: 999px; color: var(--n-cyan); font-weight: 700; font-size: .9rem; }
+.neon-body { display: grid; gap: 20px; }
+.neon-lead { font-size: clamp(1.15rem, 1.8vw, 1.4rem); line-height: 1.45; font-weight: 500; color: #fff; max-width: 40ch; }
+.neon-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 32px; }
+.neon-cols p { color: #bdb4dc; border-top: 2px solid rgba(45, 226, 230, .4); padding-top: 14px; }
+.neon-meta { color: #bdb4dc; font-size: .95rem; font-weight: 600; }
+.neon-meta a { color: var(--n-cyan); text-underline-offset: 4px; }
+
+/* ---------- Tráiler (videos verticales) ---------- */
+.trailer { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px 64px; align-items: center; }
+.trailer-copy { display: grid; gap: 18px; }
+.trailer-copy p { color: var(--muted); max-width: 40ch; }
+.trailer-frame { width: min(340px, 100%); justify-self: center; }
+.trailer-frame video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 24px; background: #000; border: 6px solid rgba(255, 255, 255, .12); }
 
 /* ---------- Secciones generales ---------- */
 .section { padding: clamp(64px, 9vw, 120px) 0; }
@@ -347,6 +372,7 @@ main > .container > .section:last-child { padding-bottom: 0; }
   .intro p { grid-column: 1; }
   .intro, .section-head, .studio, .game-hero-inner, .download, .comments { grid-template-columns: 1fr; }
   .shelf { grid-template-columns: 1fr; }
+  .neon, .trailer { grid-template-columns: 1fr; }
   .world { min-height: 600px; }
   .traits { grid-template-columns: 1fr; gap: 28px; }
   .game-hero-shot { width: min(280px, 80%); }
@@ -361,6 +387,7 @@ main > .container > .section:last-child { padding-bottom: 0; }
   .world-shot { width: 54%; bottom: -40px; }
   .world-shot.back { display: none; }
   .values { grid-template-columns: 1fr; gap: 20px; }
+  .neon-cols { grid-template-columns: 1fr; }
   .shot { width: 180px; }
   .facts { grid-template-columns: 1fr; }
   .facts dt { border-bottom: 0; padding-bottom: 0; }
