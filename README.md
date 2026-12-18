@@ -2,9 +2,10 @@
 Sitio oficial de NTAV, estudio independiente de videojuegos. HTML, CSS y JS estáticos, publicados con GitHub Pages.
 
 ## Estructura
-- `index.html`: inicio (los dos juegos, NEON GRIND en desarrollo sin imágenes, estudio, contacto)
+- `index.html`: inicio (tarjetas de los tres juegos, estudio y contacto)
+- `neon-grind.html`: NEON GRIND, en desarrollo (capturas horizontales, sin descarga)
 - `volly.html`, `one-more-star.html`: página de cada juego (tráiler, capturas, descarga, comentarios)
-- `assets/video/`: tráileres (MP4 720x1280, H.264, `+faststart`) y su imagen de portada
+- `assets/video/`: tráileres horizontales 1280x720 (`*-16x9.mp4`, H.264, `+faststart`) y su portada (`*-16x9.webp`). Se arman a partir del tráiler vertical: fondo desenfocado, el video en un marco de teléfono a la derecha y el logo a la izquierda
 - `assets/site.css`, `assets/site.js`: diseño y comportamiento compartidos
 - `assets/logos/`: logos (SVG o webp de alta resolución)
 - `assets/shots/`: capturas reales de los juegos, generadas con Godot en modo sin pantalla
@@ -26,7 +27,10 @@ Cuando el juego salga en Google Play, activa el botón "Google Play" (quita `ari
 - Tipografía: Archivo (ancho variable) para todo y Pixelify Sans solo para ONE MORE STAR.
 
 ## Añadir un juego al inicio
-Copia uno de los enlaces `.world` de `index.html` (con su logo y dos capturas) y ajusta `.shelf` en `site.css` si pasan a ser tres columnas. NEON GRIND está en el bloque `.neon` (solo texto mientras está en desarrollo).
+Copia una de las tarjetas `.game-card` de `index.html`. La imagen de la tarjeta es 16:9 (`assets/shots/<juego>/card.webp`, tres capturas sobre el color del juego). `.games` es una rejilla de 3 columnas.
+
+## Caché
+Todos los enlaces a `assets/` llevan `?v=N`. Si cambias una imagen, el CSS o el JS sin cambiar su nombre, sube ese número en todas las páginas para que los navegadores no muestren la versión vieja.
 
 ## Capturas
-Se generan con los scripts de cada juego en Godot, con Xvfb (`xvfb-run -a godot --path . --rendering-driver opengl3 -s res://tools/<script>.gd -- <salida>`) y se pasan a WebP 540x960. VOLLY necesita Godot 4.6 (en 4.7 `VirtualJoystick` choca con una clase nueva del motor); ONE MORE STAR usa 4.7.
+Se generan con los scripts de cada juego en Godot, con Xvfb (`xvfb-run -a godot --path . --rendering-driver opengl3 -s res://tools/<script>.gd -- <salida>`) y se pasan a WebP 540x960. VOLLY necesita Godot 4.6 (en 4.7 `VirtualJoystick` choca con una clase nueva del motor); ONE MORE STAR y NEON GRIND usan 4.7. NEON GRIND se juega en horizontal: sus capturas son 1280x720.

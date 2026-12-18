@@ -8,18 +8,18 @@
 <meta name="description" content="VOLLY: voleibol arcade 1 contra 1 para Android. Recibe, coloca y remata. Siempre apetece un rally más.">
 <meta property="og:title" content="VOLLY, one more rally">
 <meta property="og:description" content="Voleibol arcade 1 contra 1: recibe, coloca y remata. Un juego de NTAV.">
-<meta property="og:image" content="assets/shots/volly/menu.webp">
-<link rel="icon" href="assets/logos/volly-icon.webp" type="image/webp">
+<meta property="og:image" content="assets/shots/volly/menu.webp?v=4">
+<link rel="icon" href="assets/logos/volly-icon.webp?v=4" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body class="theme-volly">
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg" alt=""><span>NTAV</span></a>
+    <a class="brand" href="index.html" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg?v=4" alt=""><span>NTAV</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
       <a href="#trailer">Tráiler</a>
@@ -38,66 +38,50 @@
       <a class="back-link" href="index.html#juegos">← Todos los juegos</a>
       <div class="game-hero-inner">
         <div class="game-hero-copy">
-          <h1 class="volly-title"><img src="assets/logos/volly-logo.webp" alt="VOLLY, one more rally" width="1000" height="260"></h1>
+          <h1 class="volly-title"><img src="assets/logos/volly-logo.webp?v=4" alt="VOLLY, one more rally" width="1000" height="260"></h1>
           <p class="lead">Voleibol arcade uno contra uno con alma de anime deportivo. Partidos de uno o dos minutos, controles táctiles sencillos y una sola regla: siempre apetece un rally más.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#descarga">Descargar para Android</a>
-            <a class="btn" href="#trailer">Ver el tráiler</a>
+            <a class="btn" href="#capturas">Ver capturas</a>
           </div>
           <ul class="game-facts"><li>Gratis</li><li>Español e inglés</li><li>Modo zurdo</li></ul>
         </div>
-        <div class="game-hero-shot"><img src="assets/shots/volly/menu.webp" alt="Menú principal de VOLLY" width="540" height="960"></div>
+        <div class="hero-media" id="trailer">
+          <video controls playsinline preload="none" poster="assets/video/volly-trailer-16x9.webp?v=4" width="1280" height="720" aria-label="Tráiler de VOLLY">
+            <source src="assets/video/volly-trailer-16x9.mp4?v=4" type="video/mp4">
+            Tu navegador no puede reproducir el video. <a href="assets/video/volly-trailer-16x9.mp4?v=4">Descárgalo aquí</a>.
+          </video>
+        </div>
       </div>
     </div>
   </section>
 
   <div class="container">
     <section class="section">
-      <h2>Cómo se juega</h2>
-      <div class="traits">
-        <article class="trait"><h3>Un joystick y un botón</h3><p>Muévete y usa el botón, que cambia según la jugada: sacar, recibir, colocar, rematar o bloquear.</p></article>
-        <article class="trait"><h3>Rivales con personalidad</h3><p>Cuatro estilos de juego, cuatro dificultades, rivales especiales y un rival secreto de élite que hay que ganarse.</p></article>
-        <article class="trait"><h3>Partida rápida, Infinito, torneos y eventos</h3><p>Elige rival y cancha, juega sin fin contra rivales cada vez más duros, gana copas o prueba partidos con reglas locas, como jugar en la Luna.</p></article>
-      </div>
-    </section>
-
-    <section class="section" id="trailer">
-      <div class="trailer">
-        <div class="trailer-copy">
-          <h2>Tráiler</h2>
-          <p>Rallies, remates y canchas en menos de un minuto. Está grabado en vertical, como se juega en el celular.</p>
-        </div>
-        <div class="trailer-frame">
-          <video controls playsinline preload="none" poster="assets/video/volly-trailer-poster.webp" width="720" height="1280" aria-label="Tráiler de VOLLY">
-            <source src="assets/video/volly-trailer.mp4" type="video/mp4">
-            Tu navegador no puede reproducir el video. <a href="assets/video/volly-trailer.mp4">Descárgalo aquí</a>.
-          </video>
-        </div>
+      <div class="section-title"><h2>Cómo se juega</h2></div>
+      <div class="features">
+        <article class="feature"><h3>Un joystick y un botón</h3><p>Muévete y usa el botón, que cambia según la jugada: sacar, recibir, colocar, rematar o bloquear.</p></article>
+        <article class="feature"><h3>Rivales con personalidad</h3><p>Cuatro estilos de juego, cuatro dificultades, rivales especiales y un rival secreto de élite que hay que ganarse.</p></article>
+        <article class="feature"><h3>Modos para cada rato</h3><p>Partido rápido, Infinito contra rivales cada vez más duros, torneos con copas y eventos con reglas locas, como jugar en la Luna.</p></article>
+        <article class="feature"><h3>Veinte canchas, diecinueve personajes</h3><p>Del Pabellón VOLLY al Templo de la Selva o un castillo. Sube de nivel, consigue uniformes y balones y completa desafíos diarios con RALLY Coins.</p></article>
       </div>
     </section>
 
     <section class="section" id="capturas">
-      <div class="section-head"><h2>Capturas</h2><p>Capturas reales del juego. Toca una para verla en grande.</p></div>
+      <div class="section-title"><h2>Capturas</h2><p>12 capturas reales del juego. Toca una para verla en grande.</p></div>
       <div class="gallery">
-        <button class="shot" type="button"><img src="assets/shots/volly/menu.webp" alt="Menú principal de VOLLY" loading="lazy" width="540" height="960"><span class="cap">Menú</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/vs.webp" alt="Pantalla de presentación del partido" loading="lazy" width="540" height="960"><span class="cap">Presentación</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/central.webp" alt="Remate en la cancha central" loading="lazy" width="540" height="960"><span class="cap">Remate</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/tunal.webp" alt="Partido en el Coliseo ALT Tunal" loading="lazy" width="540" height="960"><span class="cap">Cancha Tunal</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/punto.webp" alt="Punto conseguido" loading="lazy" width="540" height="960"><span class="cap">Punto</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/resultados.webp" alt="Resultados del partido" loading="lazy" width="540" height="960"><span class="cap">Resultados</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/selva.webp" alt="Remate en el Templo de la Selva" loading="lazy" width="540" height="960"><span class="cap">Templo de la Selva</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/luna.webp" alt="Evento: partido en la Luna" loading="lazy" width="540" height="960"><span class="cap">Partido en la Luna</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/modos.webp" alt="Modos de juego" loading="lazy" width="540" height="960"><span class="cap">Modos de juego</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/eventos.webp" alt="Eventos con física especial" loading="lazy" width="540" height="960"><span class="cap">Eventos</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/equipo.webp" alt="Pantalla de equipo con Nala" loading="lazy" width="540" height="960"><span class="cap">Equipo</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/tienda.webp" alt="Tienda de uniformes y balones" loading="lazy" width="540" height="960"><span class="cap">Tienda</span></button>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head">
-        <h2>Veinte canchas y mucho por desbloquear</h2>
-        <p>Del Pabellón VOLLY y el Coliseo ALT Tunal al Templo de la Selva, el Muelle del Faro, un castillo o la Luna, siempre con un público que vibra con cada punto. Elige entre 19 personajes, sube de nivel, consigue uniformes y balones, completa desafíos diarios y desbloquea logros. Todo con una sola moneda: RALLY Coins.</p>
+        <button class="shot" type="button"><img src="assets/shots/volly/menu.webp?v=4" alt="Menú principal de VOLLY" loading="lazy" width="540" height="960"><span class="cap">Menú</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/vs.webp?v=4" alt="Presentación del partido" loading="lazy" width="540" height="960"><span class="cap">Presentación</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/central.webp?v=4" alt="Remate en la cancha central" loading="lazy" width="540" height="960"><span class="cap">Pabellón VOLLY</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/tunal.webp?v=4" alt="Partido en el Coliseo ALT Tunal" loading="lazy" width="540" height="960"><span class="cap">Coliseo ALT Tunal</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/selva.webp?v=4" alt="Remate en el Templo de la Selva" loading="lazy" width="540" height="960"><span class="cap">Templo de la Selva</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/luna.webp?v=4" alt="Evento: partido en la Luna" loading="lazy" width="540" height="960"><span class="cap">Partido en la Luna</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/punto.webp?v=4" alt="Punto conseguido" loading="lazy" width="540" height="960"><span class="cap">Punto</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/resultados.webp?v=4" alt="Resultados del partido" loading="lazy" width="540" height="960"><span class="cap">Resultados</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/modos.webp?v=4" alt="Modos de juego" loading="lazy" width="540" height="960"><span class="cap">Modos de juego</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/eventos.webp?v=4" alt="Eventos con física especial" loading="lazy" width="540" height="960"><span class="cap">Eventos</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/equipo.webp?v=4" alt="Pantalla de equipo con Nala" loading="lazy" width="540" height="960"><span class="cap">Equipo</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/tienda.webp?v=4" alt="Tienda de uniformes y balones" loading="lazy" width="540" height="960"><span class="cap">Tienda</span></button>
       </div>
     </section>
 
@@ -126,7 +110,7 @@
     </section>
 
     <section class="section" id="opiniones">
-      <div class="section-head"><h2>¿Qué te parece VOLLY?</h2><p>Tu comentario nos ayuda a mejorar el juego. Lo publicamos después de revisarlo.</p></div>
+      <div class="section-title"><h2>¿Qué te parece VOLLY?</h2><p>Tu comentario nos ayuda a mejorar el juego. Lo publicamos después de revisarlo.</p></div>
       <div class="comments" data-comments="volly">
         <form class="panel" novalidate>
           <h3>Deja tu comentario</h3>
@@ -148,8 +132,8 @@
 
 <footer class="container footer">
   <span>© <span data-year>2026</span> NTAV</span>
-  <div class="footer-links"><a href="index.html">Inicio</a><a href="one-more-star.html">ONE MORE STAR</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+  <div class="footer-links"><a href="index.html">Inicio</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v=4" defer></script>
 </body>
 </html>
