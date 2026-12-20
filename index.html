@@ -11,18 +11,18 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="NTAV, estudio independiente de videojuegos">
 <meta property="og:description" content="Hacemos VOLLY y ONE MORE STAR para Android, y estamos construyendo NEON GRIND.">
-<meta property="og:image" content="assets/shots/volly/menu.webp">
-<link rel="icon" href="assets/logos/ntav-mark.svg" type="image/svg+xml">
+<meta property="og:image" content="assets/video/volly-trailer-16x9.webp?v=4">
+<link rel="icon" href="assets/logos/ntav-mark.svg?v=4" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="#inicio" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg" alt=""><span>NTAV</span></a>
+    <a class="brand" href="#inicio" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg?v=4" alt=""><span>NTAV</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
       <a href="#juegos">Juegos</a>
@@ -35,74 +35,71 @@
 
 <main id="inicio">
   <div class="container">
-    <section class="intro">
+    <section class="home-intro">
       <h1>Hacemos juegos para Android desde Colombia.</h1>
-      <p>NTAV es un estudio independiente. Tenemos dos juegos: uno de voleibol para echar partidas cortas y otro para mirar el cielo con calma. El tercero, de skate, está en camino.</p>
+      <p>NTAV es un estudio independiente. Un juego de voleibol para partidas cortas, otro para mirar el cielo con calma y un tercero, de skate, que estamos construyendo.</p>
     </section>
 
     <section id="juegos" aria-label="Nuestros juegos">
-      <div class="shelf">
-        <a class="world world-volly" href="volly.html">
-          <div class="world-copy">
-            <img class="world-logo" src="assets/logos/volly-logo.webp" alt="VOLLY, one more rally" width="1000" height="260">
+      <div class="games">
+        <a class="game-card card-volly" href="volly.html">
+          <div class="game-card-media"><img src="assets/shots/volly/card.webp?v=4" alt="Capturas de VOLLY: equipo, Pabellón VOLLY y Templo de la Selva" width="1280" height="720"></div>
+          <div class="game-card-body">
+            <div class="game-card-logo"><img src="assets/logos/volly-logo.webp?v=4" alt="VOLLY, one more rally" width="1000" height="260"></div>
             <p>Voleibol arcade uno contra uno. Partidos de uno o dos minutos con un joystick y un solo botón.</p>
-            <span class="world-meta">Deportes, arcade. Gratis.</span>
-            <span class="world-go">Ver VOLLY</span>
+            <ul class="tags"><li>Deportes</li><li>Gratis</li><li>Android</li></ul>
+            <span class="card-go">Ver VOLLY</span>
           </div>
-          <img class="world-shot back" src="assets/shots/volly/equipo.webp" alt="" loading="lazy" width="540" height="960">
-          <img class="world-shot" src="assets/shots/volly/central.webp" alt="Un remate en la cancha central de VOLLY" width="540" height="960">
         </a>
 
-        <a class="world world-oms" href="one-more-star.html">
-          <div class="world-copy">
-            <span class="oms-logo"><img src="assets/logos/one-more-star.svg" alt="" width="60" height="60"><span class="oms-wordmark">ONE MORE STAR</span></span>
-            <p>Un juego incremental sobre mirar el cielo. Empieza en la ventana de tu infancia y sigue durante diez capítulos de una vida.</p>
-            <span class="world-meta">Incremental, narrativo, pixel art. Sin conexión.</span>
-            <span class="world-go">Ver ONE MORE STAR</span>
+        <a class="game-card card-oms" href="one-more-star.html">
+          <div class="game-card-media"><img src="assets/shots/oms/card.webp?v=4" alt="Capturas de ONE MORE STAR: infancia, la montaña y la estación orbital" width="1280" height="720"></div>
+          <div class="game-card-body">
+            <div class="game-card-logo"><span class="oms-logo"><img src="assets/logos/one-more-star.svg?v=4" alt="" width="48" height="48"><span class="oms-wordmark">ONE MORE STAR</span></span></div>
+            <p>Un juego incremental sobre mirar el cielo, desde la ventana de tu infancia y durante diez capítulos de una vida.</p>
+            <ul class="tags"><li>Incremental</li><li>Pixel art</li><li>Sin conexión</li></ul>
+            <span class="card-go">Ver ONE MORE STAR</span>
           </div>
-          <img class="world-shot back" src="assets/shots/oms/infancia.webp" alt="" loading="lazy" width="540" height="960">
-          <img class="world-shot" src="assets/shots/oms/montana.webp" alt="El observatorio de la montaña en ONE MORE STAR" width="540" height="960">
+        </a>
+
+        <a class="game-card card-ng" href="neon-grind.html">
+          <div class="game-card-media"><img src="assets/shots/ng/kickflip.webp?v=4" alt="NEON GRIND: un kickflip en la calle de noche" width="1280" height="720"></div>
+          <div class="game-card-body">
+            <div class="game-card-logo"><span class="ng-wordmark">NEON GRIND</span></div>
+            <p>Skate arcade nocturno en pixel art neón. Encadena trucos y grinds, y cobra el combo antes de caerte.</p>
+            <ul class="tags"><li>Skate</li><li>Arcade</li><li>En desarrollo</li></ul>
+            <span class="card-go">Ver NEON GRIND</span>
+          </div>
         </a>
       </div>
 
-      <article class="neon" id="neon-grind" aria-labelledby="neon-title">
-        <div class="neon-head">
-          <h2 class="neon-title" id="neon-title">NEON GRIND</h2>
-          <span class="neon-status">En desarrollo</span>
+      <div class="coming" id="proximamente">
+        <h2 class="coming-label">Próximamente</h2>
+        <div class="coming-item">
+          <span class="coming-name">WORLD VOLLEY</span>
+          <p>Un nuevo juego de voleibol de NTAV. Estamos trabajando en él y pronto contamos más.</p>
         </div>
-        <div class="neon-body">
-          <p class="neon-lead">Un skate arcade nocturno en pixel art neón. La ciudad está dormida y tú la cruzas sobre una tabla, entre carteles que parpadean, carros parqueados y rails que piden un grind.</p>
-          <div class="neon-cols">
-            <p>Avanzas solo; lo que importa es lo que haces encima de la tabla. Saltas más alto si mantienes el botón, te agachas para pasar bajo las vigas e impulsas cuando quieres ir más rápido.</p>
-            <p>Encadena kickflips, heelflips, shuvits y grinds en un mismo combo. Los puntos quedan en riesgo hasta que aterrizas: si te caes antes de cobrarlos, los pierdes. Nunca mueres, solo te levantas y sigues.</p>
-          </div>
-          <p class="neon-meta">Skate arcade, pixel art. Lo estamos construyendo por partes y lo puedes ver crecer en <a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a>.</p>
-        </div>
-      </article>
+      </div>
     </section>
 
     <section class="section" id="estudio">
-      <div class="studio">
-        <div>
+      <div class="about">
+        <div class="about-studio">
           <h2>Sobre el estudio</h2>
-        </div>
-        <div>
-          <p class="studio-lead">Cada juego empieza con una pregunta. Lo probamos, escuchamos a quien lo juega y lo seguimos puliendo hasta que cada detalle tenga un motivo.</p>
+          <p class="lead">Cada juego empieza con una pregunta. Lo probamos, escuchamos a quien lo juega y lo seguimos puliendo hasta que cada detalle tenga un motivo.</p>
           <dl class="values">
-            <div><dt>Curiosidad</dt><dd>Hacer preguntas, experimentar y atrevernos a probar cosas distintas.</dd></div>
-            <div><dt>Intención</dt><dd>Cada función y cada decisión tiene que sumar a la experiencia.</dd></div>
+            <div><dt>Curiosidad</dt><dd>Hacer preguntas y atrevernos a probar cosas distintas.</dd></div>
+            <div><dt>Intención</dt><dd>Cada función tiene que sumar a la experiencia.</dd></div>
             <div><dt>Calidad</dt><dd>Probar, escuchar, corregir y volver a probar.</dd></div>
-            <div><dt>Honestidad</dt><dd>Contar lo que hacemos y en qué etapa está cada juego.</dd></div>
+            <div><dt>Honestidad</dt><dd>Contar en qué etapa está cada juego.</dd></div>
           </dl>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="contacto">
-      <div class="contact">
-        <h2>Escríbenos</h2>
-        <p>Para dudas, prensa o lo que quieras contarnos sobre los juegos. También puedes dejar tu opinión en la página de cada juego.</p>
-        <a class="contact-mail" href="mailto:ntav.games@gmail.com">ntav.games@gmail.com</a>
+        <div class="contact" id="contacto">
+          <h2>Escríbenos</h2>
+          <p>Para dudas, prensa o lo que quieras contarnos sobre los juegos. También puedes dejar tu opinión en la página de cada juego.</p>
+          <a class="contact-mail" href="mailto:ntav.games@gmail.com">ntav.games@gmail.com</a>
+          <a class="text-link" href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">@ntavdeveloper en TikTok</a>
+        </div>
       </div>
     </section>
   </div>
@@ -110,8 +107,8 @@
 
 <footer class="container footer">
   <span>© <span data-year>2026</span> NTAV, estudio independiente</span>
-  <div class="footer-links"><a href="volly.html">VOLLY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="#neon-grind">NEON GRIND</a><a href="prensa-one-more-star.html">Prensa</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+  <div class="footer-links"><a href="volly.html">VOLLY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="prensa-one-more-star.html">Prensa</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v=4" defer></script>
 </body>
 </html>
