@@ -184,6 +184,14 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .badge { justify-self: start; padding: 3px 11px; border: 2px solid currentColor; border-radius: 999px; font-weight: 700; font-size: .82rem; }
 .card-ng .badge { color: var(--n-cyan); }
 
+/* Próximamente: solo texto */
+.coming { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px 28px; margin-top: 20px; padding: 20px 24px; border: 2px dashed var(--line); border-radius: var(--radius); }
+.coming-label { font-size: 1rem; font-weight: 700; font-variation-settings: 'wdth' 100; color: var(--muted); letter-spacing: 0; }
+.coming-item { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+.coming-name { font-weight: 900; font-style: italic; font-size: 1.25rem; font-variation-settings: 'wdth' 110; }
+.coming-item p { color: var(--muted); }
+@media (max-width: 680px) { .coming { grid-template-columns: 1fr; } }
+
 /* Estudio y contacto, lado a lado */
 .about { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 20px; }
 .about-studio { padding: clamp(28px, 4vw, 44px); border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); display: grid; gap: 16px; align-content: start; }
