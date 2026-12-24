@@ -6,7 +6,7 @@ Sitio oficial de NTAV, estudio independiente de videojuegos. HTML, CSS y JS est�
 - `world-volley.html`: WORLD VOLLEY, en pruebas y sin descarga pública (capturas horizontales)
 - `neon-grind.html`: NEON GRIND, en desarrollo (capturas horizontales y APK de prueba)
 - `volly.html`, `one-more-star.html`: página de cada juego (tráiler, capturas, descarga, comentarios)
-- `assets/video/`: tráileres horizontales 1280x720 (`*-16x9.mp4`, H.264, `+faststart`) y su portada (`*-16x9.webp`). Se arman a partir del tráiler vertical: fondo desenfocado, el video en un marco de teléfono a la derecha y el logo a la izquierda
+- `assets/video/`: tráileres horizontales 1280x720 (`*-trailer-16x9.mp4`, H.264, `+faststart`) y su portada (`.webp`), uno por juego. Son versiones ligeras de los originales a 1080p
 - `assets/site.css`, `assets/site.js`: diseño y comportamiento compartidos
 - `assets/logos/`: logos (SVG o webp de alta resolución)
 - `assets/shots/`: capturas reales de los juegos, generadas con Godot en modo sin pantalla
