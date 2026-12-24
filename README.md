@@ -3,6 +3,7 @@ Sitio oficial de NTAV, estudio independiente de videojuegos. HTML, CSS y JS est�
 
 ## Estructura
 - `index.html`: inicio (tarjetas de los tres juegos, estudio y contacto)
+- `world-volley.html`: WORLD VOLLEY, en pruebas y sin descarga pública (capturas horizontales)
 - `neon-grind.html`: NEON GRIND, en desarrollo (capturas horizontales y APK de prueba)
 - `volly.html`, `one-more-star.html`: página de cada juego (tráiler, capturas, descarga, comentarios)
 - `assets/video/`: tráileres horizontales 1280x720 (`*-16x9.mp4`, H.264, `+faststart`) y su portada (`*-16x9.webp`). Se arman a partir del tráiler vertical: fondo desenfocado, el video en un marco de teléfono a la derecha y el logo a la izquierda
@@ -27,7 +28,7 @@ Cuando el juego salga en Google Play, activa el botón "Google Play" (quita `ari
 - Tipografía: Archivo (ancho variable) para todo y Pixelify Sans solo para ONE MORE STAR.
 
 ## Añadir un juego al inicio
-Copia una de las tarjetas `.game-card` de `index.html`. La imagen de la tarjeta es 16:9 (`assets/shots/<juego>/card.webp`, tres capturas sobre el color del juego). `.games` es una rejilla de 3 columnas.
+Copia una de las tarjetas `.game-card` de `index.html`. La imagen de la tarjeta es 16:9 (`assets/shots/<juego>/card.webp`, tres capturas sobre el color del juego). `.games` es una rejilla de 2 columnas. Los juegos que todavía no tienen página van en `.next-list` ("En camino"): imagen, dos frases y la etapa en que están.
 
 ## Caché
 Todos los enlaces a `assets/` llevan `?v=N`. Si cambias una imagen, el CSS o el JS sin cambiar su nombre, sube ese número en todas las páginas para que los navegadores no muestren la versión vieja.
