@@ -217,10 +217,10 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .next-undead .next-stage { color: #ffc247; }
 .next-cats { background: #7a1f35; color: #fff3d9; }
 .next-cats .next-stage { color: #ffc95c; }
-.next-verdant { background: #14513a; color: #eaf6e6; }
+.next-verdant { background: #27663e; color: #fff4dc; }
 .next-verdant .next-body { justify-content: flex-end; }
 .next-verdant h3 { font-size: clamp(2.2rem, 3.4vw, 3rem); font-variation-settings: 'wdth' 110; }
-.next-verdant .next-stage { margin-top: 0; color: #a8e08a; }
+.next-verdant .next-stage { margin-top: 0; color: #fcd962; }
 @media (max-width: 900px) {
   .next-list { grid-template-columns: 1fr; }
   .next-verdant .next-body { padding-top: 56px; }
