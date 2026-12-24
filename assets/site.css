@@ -213,8 +213,8 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .next-body h3 { font-size: 1.5rem; font-weight: 900; line-height: 1.05; }
 .next-body p { font-size: 1rem; line-height: 1.5; }
 .next-stage { margin-top: auto; padding-top: 6px; font-size: .88rem; font-weight: 700; }
-.next-undead { background: #1b2128; color: #f2efe2; }
-.next-undead .next-stage { color: #ffc247; }
+.next-hex { background: #1b2128; color: #f2efe2; }
+.next-hex .next-stage { color: #ffc247; }
 .next-cats { background: #7a1f35; color: #fff3d9; }
 .next-cats .next-stage { color: #ffc95c; }
 .next-verdant { background: #27663e; color: #fff4dc; }
