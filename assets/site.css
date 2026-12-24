@@ -218,6 +218,9 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .next-hex .hex-logo { display: block; width: 128px; height: 183px; margin-top: -132px; aspect-ratio: auto; object-fit: fill; image-rendering: pixelated; filter: drop-shadow(0 0 10px #0b0e14) drop-shadow(0 0 10px #0b0e14); }
 .next-hex .next-stage { color: #ffc247; }
 .next-cats { background: #7a1f35; color: #fff3d9; }
+/* Fondo partido en dos bandos, como el icono del juego */
+.cats-logo { display: grid; place-items: center; aspect-ratio: 16 / 9; background: linear-gradient(90deg, #ffce4f 50%, #19a89f 50%); }
+.next-cats .cats-logo img { width: 66%; height: auto; aspect-ratio: auto; object-fit: contain; }
 .next-cats .next-stage { color: #ffc95c; }
 .next-verdant { background: #27663e; color: #fff4dc; }
 .next-verdant .next-body { justify-content: flex-end; }
