@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#1e46a0">
 <title>VOLLY, voleibol arcade para Android | NTAV</title>
-<meta name="description" content="VOLLY: voleibol arcade 1 contra 1 para Android. Recibe, coloca y remata. Siempre apetece un rally más.">
+<meta name="description" content="VOLLY: voleibol arcade 1 contra 1 para Android. 39 personajes, 20 canchas, carrera con tu club, torneos, dobles y una gira por seis planetas.">
 <meta property="og:title" content="VOLLY, one more rally">
 <meta property="og:description" content="Voleibol arcade 1 contra 1: recibe, coloca y remata. Un juego de NTAV.">
-<meta property="og:image" content="assets/shots/volly/menu.webp?v=4">
+<meta property="og:image" content="assets/shots/volly/menu-nuevo.webp?v=12">
 <link rel="icon" href="assets/logos/volly-icon.webp?v=4" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=11">
+<link rel="stylesheet" href="assets/site.css?v=12">
 </head>
 <body class="theme-volly">
 
@@ -23,6 +23,8 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
       <a href="#trailer">Tráiler</a>
+      <a href="#juego">El juego</a>
+      <a href="#modos">Modos</a>
       <a href="#capturas">Capturas</a>
       <a href="#descarga">Descarga</a>
       <a href="#opiniones">Opiniones</a>
@@ -44,7 +46,7 @@
             <a class="btn btn-primary" href="#descarga">Descargar para Android</a>
             <a class="btn" href="#capturas">Ver capturas</a>
           </div>
-          <ul class="game-facts"><li>Gratis</li><li>Español e inglés</li><li>Modo zurdo</li></ul>
+          <ul class="game-facts"><li>Gratis</li><li>Español, inglés y portugués</li><li>Versión 1.6.0</li></ul>
         </div>
         <div class="hero-media" id="trailer">
           <video controls playsinline preload="none" poster="assets/video/volly-trailer-16x9.webp?v=11" width="1280" height="720" aria-label="Tráiler de VOLLY">
@@ -57,38 +59,94 @@
   </section>
 
   <div class="container">
-    <section class="section">
-      <div class="section-title"><h2>Cómo se juega</h2></div>
+    <section class="section" id="juego">
+      <div class="section-title"><h2>Cómo se juega</h2><p>Un partido dura uno o dos minutos. Recibes, colocas y rematas antes de que el balón toque tu suelo.</p></div>
       <div class="features">
-        <article class="feature"><h3>Un joystick y un botón</h3><p>Muévete y usa el botón, que cambia según la jugada: sacar, recibir, colocar, rematar o bloquear.</p></article>
-        <article class="feature"><h3>Rivales con personalidad</h3><p>Cuatro estilos de juego, cuatro dificultades, rivales especiales y un rival secreto de élite que hay que ganarse.</p></article>
-        <article class="feature"><h3>Modos para cada rato</h3><p>Partido rápido, Infinito contra rivales cada vez más duros, torneos con copas, una carrera con tu propio club y eventos con reglas locas, como jugar en la Luna.</p></article>
-        <article class="feature"><h3>Veinte canchas, diecinueve personajes</h3><p>Del Pabellón VOLLY al Templo de la Selva o un castillo. Sube de nivel, consigue uniformes y balones y completa desafíos diarios con RALLY Coins.</p></article>
+        <article class="feature"><h3>Un joystick y un botón</h3><p>Con el joystick te mueves. El botón cambia solo según la jugada: sacar, recibir, colocar, rematar o bloquear.</p></article>
+        <article class="feature"><h3>El momento lo es todo</h3><p>Cuanto mejor calculas el golpe, mejor sale. Una buena recepción prepara una colocación limpia, y esa colocación, un remate difícil de parar.</p></article>
+        <article class="feature"><h3>Un súper por personaje</h3><p>Cada buena jugada llena tu energía. Cuando está completa aparece el botón SÚPER, y tu remate sale con la animación propia de tu personaje.</p></article>
+        <article class="feature"><h3>Rivales que te leen</h3><p>Hay cuatro dificultades y rivales que atacan, defienden y bloquean cada uno a su manera. También hay un rival secreto de élite que hay que ganarse.</p></article>
       </div>
     </section>
-
+    <section class="section">
+      <div class="split">
+        <div class="split-copy"><h2>Partidos en otros planetas</h2><p>La Gira Galáctica recorre seis planetas: Selenia, Rubra, Criona, Tempestia, El Abismo y Cumbre Estelar. En cada uno el balón y los saltos se comportan de otra manera.</p><p>Ganas tres partidos, te enfrentas al jefe del planeta y viajas al siguiente.</p></div>
+        <div class="split-media">
+          <button class="shot" type="button"><img src="assets/shots/volly/gira.webp?v=12" alt="Mapa de la Gira Galáctica con seis planetas" loading="lazy" width="540" height="960"><span class="cap">Gira Galáctica</span></button>
+          <button class="shot" type="button"><img src="assets/shots/volly/gira-jefe.webp?v=12" alt="Partido contra un jefe con la Tierra al fondo" loading="lazy" width="540" height="960"><span class="cap">Un jefe en Selenia</span></button>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="modos">
+      <div class="section-title"><h2>Todos los modos</h2></div>
+      <dl class="facts">
+        <dt>Partido rápido</dt><dd>Eliges rival, dificultad y cancha, y a jugar.</dd>
+        <dt>Infinito</dt><dd>Rivales seguidos, cada vez más duros, hasta que pierdes. Queda guardada tu mejor racha.</dd>
+        <dt>Torneos</dt><dd>12 copas con cuadro de eliminación, premios y rivales propios.</dd>
+        <dt>Eventos</dt><dd>17 partidos con reglas raras: la Luna, Marte, viento, hielo, un agujero negro, un apagón o personajes gigantes.</dd>
+        <dt>Carrera</dt><dd>Creas tu club, fichas personajes y subes seis divisiones, de la Liga de Barrio a la Superliga Mundial.</dd>
+        <dt>Gira Galáctica</dt><dd>Seis planetas con su propia física y un jefe en cada uno.</dd>
+        <dt>Dobles</dt><dd>Dos contra dos con un compañero al que le das órdenes: que te coloque, que remate o que bloquee.</dd>
+        <dt>Dos jugadores</dt><dd>En el mismo celular, cada uno en un lado de la pantalla, o en dos celulares conectados al mismo wifi.</dd>
+        <dt>Minijuegos</dt><dd>Dianas de saque, Muro en la red, Defensa imposible y un Modo zen sin marcador.</dd>
+        <dt>Editor de eventos</dt><dd>Eliges cancha, gravedad, viento y tamaño del balón, y compartes tu evento con un código.</dd>
+      </dl>
+    </section>
+    <section class="section">
+      <div class="split split-flip">
+        <div class="split-copy"><h2>Tu club, desde el barrio</h2><p>En la carrera diriges un club propio. Entrenas a una plantilla de ocho personajes que suben de nivel y se cansan, así que toca rotarlos.</p><p>También llevas el presupuesto, los patrocinadores, la afición y las instalaciones. Además de la liga hay una Copa del Club y 18 hitos por cumplir.</p></div>
+        <div class="split-media">
+          <button class="shot" type="button"><img src="assets/shots/volly/carrera-club.webp?v=12" alt="Inicio de la carrera con el próximo partido" loading="lazy" width="540" height="960"><span class="cap">Tu próximo partido</span></button>
+          <button class="shot" type="button"><img src="assets/shots/volly/club.webp?v=6" alt="Instalaciones del club" loading="lazy" width="540" height="960"><span class="cap">Tus instalaciones</span></button>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="personajes">
+      <div class="section-title"><h2>39 personajes</h2><p>Empiezas con Dante, Bastián y Nilo. Los demás se consiguen subiendo de nivel o ganando copas, y cada uno tiene su remate especial.</p></div>
+      <ul class="roster"><li>Dante</li><li>Bastián</li><li>Nilo</li><li>Brisa</li><li>Titán</li><li>Vera</li><li>Kai</li><li>Nala</li><li>Tobi</li><li>Duna</li><li>Rocco</li><li>Mika</li><li>Zeta</li><li>Selene</li><li>Bruno</li><li>Ivy</li><li>Ronin</li><li>Estela</li><li>Cometa</li><li>Aria</li><li>Bruma</li><li>Coral</li><li>Dax</li><li>Elio</li><li>Fénix</li><li>Gala</li><li>Hugo</li><li>Iris</li><li>Jade</li><li>Koa</li><li>Lía</li><li>Milo</li><li>Nova</li><li>Otto</li><li>Pía</li><li>Rex</li><li>Sol</li><li>Taiga</li><li>Yuki</li></ul>
+    </section>
+    <section class="section">
+      <div class="section-title"><h2>Lo que lo hace distinto cada día</h2></div>
+      <div class="features">
+        <article class="feature"><h3>Veinte canchas</h3><p>Del Gimnasio del Instituto a Playa Dorada, el Templo de la Selva, el Patio del Castillo o una estación orbital. En algunos partidos llueve o nieva.</p></article>
+        <article class="feature"><h3>Un narrador que sigue el partido</h3><p>Comenta en español con 339 frases distintas según lo que pasa en la cancha. Si prefieres leer, hay subtítulos.</p></article>
+        <article class="feature"><h3>Algo que hacer hoy</h3><p>Desafíos diarios, misiones semanales, racha por entrar y un pase de temporada de 30 niveles. Todo da RALLY Coins, la moneda del juego.</p></article>
+        <article class="feature"><h3>Hazlo tuyo</h3><p>Uniformes que diseñas tú, balones, celebraciones, gestos, estelas, títulos, un álbum de cromos y un modo foto. Y 24 logros.</p></article>
+      </div>
+    </section>
     <section class="section" id="capturas">
-      <div class="section-title"><h2>Capturas</h2><p>19 capturas reales del juego. Las primeras son de la próxima versión. Toca una para verla en grande.</p></div>
+      <div class="section-title"><h2>Capturas</h2><p>Son del juego real. Toca una para verla en grande.</p></div>
       <div class="gallery">
-        <button class="shot" type="button"><img src="assets/shots/volly/nova.webp?v=6" alt="Nova en la pantalla de equipo" loading="lazy" width="540" height="960"><span class="cap">Nova</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/menu-nuevo.webp?v=12" alt="Menú principal de VOLLY 1.6.0" loading="lazy" width="540" height="960"><span class="cap">Menú</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/modos-de-juego.webp?v=12" alt="Lista de modos de juego" loading="lazy" width="540" height="960"><span class="cap">Modos de juego</span></button>
         <button class="shot" type="button"><img src="assets/shots/volly/especial-jade.webp?v=6" alt="Remate especial de Jade" loading="lazy" width="540" height="960"><span class="cap">¡Dragón de jade!</span></button>
         <button class="shot" type="button"><img src="assets/shots/volly/especial-dax.webp?v=6" alt="Remate especial de Dax" loading="lazy" width="540" height="960"><span class="cap">¡Meteorito!</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/carrera.webp?v=6" alt="Modo carrera con tu propio club" loading="lazy" width="540" height="960"><span class="cap">Carrera</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/liga.webp?v=6" alt="Tabla de la Liga de Barrio" loading="lazy" width="540" height="960"><span class="cap">Tu liga</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/club.webp?v=6" alt="Instalaciones del club" loading="lazy" width="540" height="960"><span class="cap">Tu club</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/perfil.webp?v=6" alt="Fotos de perfil de los personajes" loading="lazy" width="540" height="960"><span class="cap">Fotos de perfil</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/menu.webp?v=4" alt="Menú principal de VOLLY" loading="lazy" width="540" height="960"><span class="cap">Menú</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/vs.webp?v=4" alt="Presentación del partido" loading="lazy" width="540" height="960"><span class="cap">Presentación</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/central.webp?v=4" alt="Remate en la cancha central" loading="lazy" width="540" height="960"><span class="cap">Pabellón VOLLY</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/tunal.webp?v=4" alt="Partido en el Coliseo ALT Tunal" loading="lazy" width="540" height="960"><span class="cap">Coliseo ALT Tunal</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/dobles.webp?v=12" alt="Partido de dobles, dos contra dos" loading="lazy" width="540" height="960"><span class="cap">Dobles</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/dos-jugadores.webp?v=12" alt="Dos jugadores en el mismo celular" loading="lazy" width="540" height="960"><span class="cap">Dos jugadores</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/nieve.webp?v=12" alt="Partido con nieve en el Refugio Nevado" loading="lazy" width="540" height="960"><span class="cap">Refugio Nevado</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/apagon.webp?v=12" alt="Evento con la cancha a oscuras" loading="lazy" width="540" height="960"><span class="cap">Apagón</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/gigantes.webp?v=12" alt="Evento de gigantes en el Patio del Castillo" loading="lazy" width="540" height="960"><span class="cap">Gigantes</span></button>
         <button class="shot" type="button"><img src="assets/shots/volly/selva.webp?v=4" alt="Remate en el Templo de la Selva" loading="lazy" width="540" height="960"><span class="cap">Templo de la Selva</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/tunal.webp?v=4" alt="Partido en el Coliseo ALT Tunal" loading="lazy" width="540" height="960"><span class="cap">Coliseo ALT Tunal</span></button>
         <button class="shot" type="button"><img src="assets/shots/volly/luna.webp?v=4" alt="Evento: partido en la Luna" loading="lazy" width="540" height="960"><span class="cap">Partido en la Luna</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/minijuegos.webp?v=12" alt="Lista de minijuegos" loading="lazy" width="540" height="960"><span class="cap">Minijuegos</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/editor.webp?v=12" alt="Editor para crear eventos propios" loading="lazy" width="540" height="960"><span class="cap">Editor de eventos</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/nova.webp?v=6" alt="Nova en la pantalla de equipo" loading="lazy" width="540" height="960"><span class="cap">Nova</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/liga.webp?v=6" alt="Tabla de la Liga de Barrio" loading="lazy" width="540" height="960"><span class="cap">Tu liga</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/coleccion.webp?v=12" alt="Colección con celebraciones" loading="lazy" width="540" height="960"><span class="cap">Colección</span></button>
+        <button class="shot" type="button"><img src="assets/shots/volly/tienda.webp?v=4" alt="Tienda de uniformes y balones" loading="lazy" width="540" height="960"><span class="cap">Tienda</span></button>
         <button class="shot" type="button"><img src="assets/shots/volly/punto.webp?v=4" alt="Punto conseguido" loading="lazy" width="540" height="960"><span class="cap">Punto</span></button>
         <button class="shot" type="button"><img src="assets/shots/volly/resultados.webp?v=4" alt="Resultados del partido" loading="lazy" width="540" height="960"><span class="cap">Resultados</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/modos.webp?v=4" alt="Modos de juego" loading="lazy" width="540" height="960"><span class="cap">Modos de juego</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/eventos.webp?v=4" alt="Eventos con física especial" loading="lazy" width="540" height="960"><span class="cap">Eventos</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/equipo.webp?v=4" alt="Pantalla de equipo con Nala" loading="lazy" width="540" height="960"><span class="cap">Equipo</span></button>
-        <button class="shot" type="button"><img src="assets/shots/volly/tienda.webp?v=4" alt="Tienda de uniformes y balones" loading="lazy" width="540" height="960"><span class="cap">Tienda</span></button>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-title"><h2>Preguntas frecuentes</h2></div>
+      <div class="faq">
+        <details><summary>¿Cuánto cuesta?</summary><p>Es gratis. En esta versión de prueba los anuncios son de mentira y las compras no cobran.</p></details>
+        <details><summary>¿Necesito internet o una cuenta?</summary><p>No necesitas cuenta. Puedes jugar solo o con otra persona en el mismo celular. Para jugar en dos celulares basta con que estén en el mismo wifi; por internet todavía no se puede.</p></details>
+        <details><summary>¿Los especiales dan ventaja?</summary><p>No. Cambian cómo se ve el remate, no su fuerza. Todos los súper funcionan igual.</p></details>
+        <details><summary>¿Se puede adaptar a mí?</summary><p>Sí. Hay modo zurdo, controles a una mano, botones de distinto tamaño y un modo para daltonismo.</p></details>
+        <details><summary>¿En qué idiomas está?</summary><p>Español, inglés y portugués. La voz del narrador está en español.</p></details>
       </div>
     </section>
 
@@ -100,12 +158,13 @@
           <p>Si algo falla, cuéntanoslo en las opiniones de abajo.</p>
         </div>
         <div class="download-side">
-          <a class="btn btn-primary" href="https://github.com/Ntavdeveloper/ntav-website/releases/download/juegos-v2/VOLLY_1.2.0_prueba.apk" download rel="noopener"><span>Descargar APK</span><span class="btn-sub">67 MB</span></a>
+          <a class="btn btn-primary" href="https://github.com/Ntavdeveloper/ntav-website/releases/download/juegos-v3/VOLLY_1.6.0_prueba.apk" download rel="noopener"><span>Descargar APK</span><span class="btn-sub">72 MB</span></a>
           <a class="btn theme-btn-ghost" href="#" aria-disabled="true" tabindex="-1"><span>Google Play</span><span class="btn-sub">Próximamente</span></a>
-          <p class="note">Android, versión 1.2.0 de prueba.</p>
+          <p class="note">Android, versión 1.6.0 de prueba.</p>
           <details class="install-guide">
             <summary>Cómo instalarlo</summary>
             <ol>
+              <li>Si ya tenías una versión de prueba anterior, desinstálala primero. Se pierde el progreso guardado.</li>
               <li>Descarga el archivo <strong>.apk</strong> desde tu celular Android.</li>
               <li>Ábrelo desde las descargas. Si Android lo pide, permite <strong>instalar apps desconocidas</strong> para tu navegador.</li>
               <li>Pulsa <strong>Instalar</strong> y abre el juego.</li>
@@ -139,8 +198,8 @@
 
 <footer class="container footer">
   <span>© <span data-year>2026</span> NTAV</span>
-  <div class="footer-links"><a href="index.html">Inicio</a><a href="world-volley.html">WORLD VOLLEY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+  <div class="footer-links"><a href="index.html">Inicio</a><a href="world-volley.html">WORLD VOLLEY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="verdant.html">VERDANT</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js?v=11" defer></script>
+<script src="assets/site.js?v=12" defer></script>
 </body>
 </html>
