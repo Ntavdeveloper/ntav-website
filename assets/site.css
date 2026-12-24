@@ -214,6 +214,8 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .next-body p { font-size: 1rem; line-height: 1.5; }
 .next-stage { margin-top: auto; padding-top: 6px; font-size: .88rem; font-weight: 700; }
 .next-hex { background: #1b2128; color: #f2efe2; }
+/* Logo en pixel art: 128x183 es su tamaño nativo, solo ampliar por enteros */
+.next-hex .hex-logo { display: block; width: 128px; height: 183px; margin-top: -132px; aspect-ratio: auto; object-fit: fill; image-rendering: pixelated; filter: drop-shadow(0 0 10px #0b0e14) drop-shadow(0 0 10px #0b0e14); }
 .next-hex .next-stage { color: #ffc247; }
 .next-cats { background: #7a1f35; color: #fff3d9; }
 .next-cats .next-stage { color: #ffc95c; }
