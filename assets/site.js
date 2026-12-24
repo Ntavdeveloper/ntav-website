@@ -75,6 +75,28 @@
     });
   }
 
+  /* ---- Tráiler en grande ---- */
+  const trailers = $$('[data-trailer]');
+  if (trailers.length) {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'lightbox';
+    dlg.innerHTML = '<button class="lightbox-close" type="button">CERRAR ✕</button>' +
+      '<video controls playsinline width="1280" height="720"></video>';
+    document.body.appendChild(dlg);
+    const video = $('video', dlg);
+    trailers.forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      video.src = a.href;
+      video.setAttribute('aria-label', 'Tráiler de ' + a.dataset.trailer);
+      dlg.showModal();
+      video.play().catch(() => {});
+    }));
+    $('.lightbox-close', dlg).addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+    // Al cerrar se suelta el video para que no siga sonando ni descargando
+    dlg.addEventListener('close', () => { video.pause(); video.removeAttribute('src'); video.load(); });
+  }
+
   /* ---- Comentarios públicos (Supabase) ---- */
   const root = $('[data-comments]');
   if (!root) return;

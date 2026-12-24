@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=10">
+<link rel="stylesheet" href="assets/site.css?v=11">
 </head>
 <body class="theme-wv">
 
@@ -22,6 +22,7 @@
     <a class="brand" href="index.html" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg?v=4" alt=""><span>NTAV</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
+      <a href="#trailer">Tráiler</a>
       <a href="#juego">El juego</a>
       <a href="#capturas">Capturas</a>
       <a href="index.html#juegos">Otros juegos</a>
@@ -44,7 +45,12 @@
           </div>
           <ul class="game-facts"><li>Android y PC</li><li>Manager y partido</li><li>Versión 1.5 en pruebas</li></ul>
         </div>
-        <div class="hero-media"><img src="assets/shots/wv/recibir.webp?v=6" alt="Un saque llega a la cancha con la grada llena" width="1280" height="720"></div>
+        <div class="hero-media" id="trailer">
+          <video controls playsinline preload="none" poster="assets/video/world-volley-trailer-16x9.webp?v=11" width="1280" height="720" aria-label="Tráiler de WORLD VOLLEY">
+            <source src="assets/video/world-volley-trailer-16x9.mp4?v=11" type="video/mp4">
+            Tu navegador no puede reproducir el video. <a href="assets/video/world-volley-trailer-16x9.mp4?v=11">Descárgalo aquí</a>.
+          </video>
+        </div>
       </div>
     </div>
   </section>
@@ -96,6 +102,6 @@
   <span>© <span data-year>2026</span> NTAV</span>
   <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js?v=4" defer></script>
+<script src="assets/site.js?v=11" defer></script>
 </body>
 </html>
