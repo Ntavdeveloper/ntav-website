@@ -32,6 +32,11 @@
   --n-pink: #ff3ea5;
   --n-cyan: #2de2e6;
 
+  /* WORLD VOLLEY: el coral de su cancha y el azul de su pabellón */
+  --w-court: #ff6b4a;
+  --w-night: #0a1733;
+  --w-gold: #ffc845;
+
   /* Valores activos (los cambia cada tema) */
   --bg: var(--paper);
   --fg: var(--ink);
@@ -82,6 +87,16 @@
   --surface: var(--n-deep); --accent: var(--n-pink); --accent-ink: #fff; --link: var(--n-cyan);
   --hero: #120a2e;
 }
+
+.theme-wv {
+  color-scheme: dark;
+  --bg: var(--w-night); --fg: #f3f6ff; --muted: #aebbdc; --line: rgba(174, 187, 220, .2);
+  --surface: #13234a; --accent: var(--w-gold); --accent-ink: var(--w-night); --link: var(--w-gold);
+  --hero: var(--w-court);
+  --display-wdth: 100; --display-wght: 900;
+}
+/* La portada es la cancha: tinta oscura sobre coral */
+.theme-wv .game-hero { --fg: var(--w-night); --muted: #3a1a1e; --accent: var(--w-night); --accent-ink: #fff; color: var(--fg); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
@@ -149,7 +164,7 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .home-intro h1 { font-size: clamp(2.3rem, 5vw, 4.4rem); line-height: 1; letter-spacing: -.02em; max-width: 16ch; }
 .home-intro p { color: var(--muted); font-size: clamp(1.05rem, 1.5vw, 1.2rem); max-width: 52ch; }
 
-.games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .game-card {
   display: grid; grid-template-rows: auto 1fr; overflow: hidden; border-radius: var(--radius);
   text-decoration: none; color: #fff; transition: transform .25s cubic-bezier(.2, .8, .2, 1), box-shadow .25s;
@@ -173,6 +188,9 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .card-ng { background: var(--n-night); color: #ece6ff; box-shadow: inset 0 0 0 1px rgba(255, 62, 165, .35); }
 .card-ng .card-go { color: var(--n-cyan); }
 
+.card-wv { background: var(--w-court); color: var(--w-night); }
+.card-wv .game-card-body p, .card-wv .tags { opacity: 1; }
+
 .oms-logo { display: flex; align-items: center; gap: 12px; }
 .oms-logo img { width: 48px; height: 48px; }
 .oms-wordmark { font-family: var(--pixel); font-weight: 600; font-size: 1.7rem; line-height: 1; letter-spacing: .03em; color: #fff4d6; }
@@ -181,22 +199,32 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
   font-variation-settings: 'wdth' 125; color: #fff;
   text-shadow: 0 0 2px #fff, 0 0 10px var(--n-pink), 0 0 24px rgba(255, 62, 165, .5);
 }
+.wv-wordmark { font-weight: 900; font-size: 2rem; line-height: 1; font-variation-settings: 'wdth' 100; color: var(--w-night); }
 .badge { justify-self: start; padding: 3px 11px; border: 2px solid currentColor; border-radius: 999px; font-weight: 700; font-size: .82rem; }
 .card-ng .badge { color: var(--n-cyan); }
 
-/* Próximamente: solo texto */
-.coming { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 28px 48px; margin-top: 20px; padding: clamp(24px, 3.6vw, 40px); border: 2px dashed var(--line); border-radius: var(--radius); }
-.coming-head { display: grid; gap: 12px; align-content: start; }
-.coming-label { justify-self: start; padding: 3px 11px; border: 2px solid var(--accent); border-radius: 999px; color: var(--link); font-weight: 700; font-size: .82rem; }
-.coming-name { font-weight: 900; font-style: italic; font-size: clamp(1.8rem, 3vw, 2.4rem); font-variation-settings: 'wdth' 112; letter-spacing: 0; }
-.coming-lead { font-size: 1.05rem; max-width: 40ch; }
-.coming .tags { color: var(--muted); opacity: 1; }
-.coming-points { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; margin: 0; }
-.coming-points div { border-top: 1px solid var(--line); padding-top: 12px; }
-.coming-points dt { font-weight: 800; }
-.coming-points dd { margin: 4px 0 0; color: var(--muted); font-size: .95rem; }
-@media (max-width: 1000px) { .coming { grid-template-columns: 1fr; } }
-@media (max-width: 680px) { .coming-points { grid-template-columns: 1fr; } }
+/* En camino: juegos que todavía no tienen página */
+.next { margin-top: clamp(48px, 6vw, 80px); }
+.next h2 { margin-bottom: 24px; }
+.next-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.next-card { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); }
+.next-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.next-body { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; }
+.next-body h3 { font-size: 1.5rem; font-weight: 900; line-height: 1.05; }
+.next-body p { font-size: 1rem; line-height: 1.5; }
+.next-stage { margin-top: auto; padding-top: 6px; font-size: .88rem; font-weight: 700; }
+.next-undead { background: #1b2128; color: #f2efe2; }
+.next-undead .next-stage { color: #ffc247; }
+.next-cats { background: #7a1f35; color: #fff3d9; }
+.next-cats .next-stage { color: #ffc95c; }
+.next-verdant { background: #14513a; color: #eaf6e6; }
+.next-verdant .next-body { justify-content: flex-end; }
+.next-verdant h3 { font-size: clamp(2.2rem, 3.4vw, 3rem); font-variation-settings: 'wdth' 110; }
+.next-verdant .next-stage { margin-top: 0; color: #a8e08a; }
+@media (max-width: 900px) {
+  .next-list { grid-template-columns: 1fr; }
+  .next-verdant .next-body { padding-top: 56px; }
+}
 
 /* Estudio y contacto, lado a lado */
 .about { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 20px; }
@@ -234,6 +262,7 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .oms-title .oms-logo img { width: 64px; height: 64px; }
 .oms-title .oms-wordmark { font-size: clamp(2rem, 4vw, 3.2rem); }
 .oms-tag { font-family: var(--pixel); color: var(--o-gold); font-size: 1.05rem; letter-spacing: .02em; }
+.wv-title img { width: min(420px, 100%); }
 .ng-title { display: grid; gap: 14px; justify-items: start; }
 .ng-title .ng-wordmark { font-size: clamp(2.6rem, 5.4vw, 4.2rem); }
 .theme-ng .badge { color: var(--n-cyan); }
@@ -328,7 +357,6 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
   .games { grid-template-columns: 1fr 1fr; }
-  .games .card-ng { grid-column: 1 / -1; }
   .about, .game-hero-inner, .download, .comments { grid-template-columns: 1fr; }
   .menu-toggle { display: inline-flex; }
   .nav { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 18px; padding: 20px var(--gutter) 28px; background: var(--bg); border-bottom: 1px solid var(--line); display: none; font-size: 1.1rem; }
