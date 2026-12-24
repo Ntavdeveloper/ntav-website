@@ -223,12 +223,18 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .next-cats .cats-logo img { width: 66%; height: auto; aspect-ratio: auto; object-fit: contain; }
 .next-cats .next-stage { color: #ffc95c; }
 .next-verdant { background: #27663e; color: #fff4dc; }
-.next-verdant .next-body { justify-content: flex-end; }
-.next-verdant h3 { font-size: clamp(2.2rem, 3.4vw, 3rem); font-variation-settings: 'wdth' 110; }
-.next-verdant .next-stage { margin-top: 0; color: #fcd962; }
+/* Pixel art al doble de su tamaño nativo (64x64 y 150x48); solo escalar por enteros */
+.verdant-logo { display: flex; flex-direction: column; align-items: center; justify-content: center; aspect-ratio: 16 / 9; background: #fff4dc; }
+.next-verdant .verdant-logo img { aspect-ratio: auto; object-fit: fill; image-rendering: pixelated; }
+.next-verdant .verdant-icono { width: 128px; height: 128px; }
+.next-verdant .verdant-nombre { position: relative; width: 300px; height: 96px; margin-top: -44px; }
+@media (min-width: 901px) and (max-width: 1120px), (max-width: 370px) {
+  .next-verdant .verdant-icono { width: 64px; height: 64px; }
+  .next-verdant .verdant-nombre { width: 150px; height: 48px; margin-top: -8px; }
+}
+.next-verdant .next-stage { color: #fcd962; }
 @media (max-width: 900px) {
   .next-list { grid-template-columns: 1fr; }
-  .next-verdant .next-body { padding-top: 56px; }
 }
 
 /* Estudio y contacto, lado a lado */
