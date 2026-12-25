@@ -1,0 +1,51 @@
+/* Minidemos: marco, controles y ventana del inicio. Usan los colores de cada página. */
+.demo { display: grid; gap: 12px; max-width: min(100%, calc(76svh * var(--demo-ratio, 1.78))); margin-inline: auto; }
+.demo-hint { min-height: 3.2em; display: flex; align-items: center; margin: 0; font-weight: 700; font-size: 1.08rem; line-height: 1.4; }
+.demo-stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius); background: #05070f; border: 1px solid var(--line); }
+.demo-stage canvas { display: block; width: 100%; height: 100%; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.demo-stage canvas:focus-visible { outline: 0; }
+.demo-stage:has(canvas:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px; }
+/* Mientras se juega, arrastrar sobre el juego no mueve la página */
+.is-playing .demo-stage canvas, .is-playing .demo-key { touch-action: none; }
+.demo-cover { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 20px; text-align: center; background: rgba(5, 8, 20, .74); color: #fff; }
+.demo-cover[hidden], .demo-pad[hidden] { display: none; }
+.demo-title { font-size: clamp(1.5rem, 4vw, 2.4rem); font-weight: 900; line-height: 1.1; text-wrap: balance; }
+.demo-cover p { max-width: 44ch; line-height: 1.45; text-wrap: pretty; }
+.demo-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px; }
+.demo-pad { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.demo-key { min-width: 64px; min-height: 56px; padding: 8px 18px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--fg); font-weight: 800; line-height: 1.2; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.demo-key:hover { border-color: var(--accent); }
+.demo-key:active, .demo-key[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.demo-key:disabled { opacity: .5; cursor: default; border-color: var(--line); }
+.demo-key.is-big { flex: 1 1 150px; max-width: 320px; background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.demo-key.is-big:active { background: color-mix(in srgb, var(--accent) 78%, #fff); }
+.demo-key.is-glow { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 40%, transparent); }
+@media (hover: hover) and (pointer: fine) { .demo-pad.is-touch-only { display: none; } }
+.demo-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.demo-keys { flex: 1 1 240px; margin: 0; color: var(--muted); font-size: .95rem; }
+.demo-small { min-height: 44px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--fg); font-weight: 600; font-size: .92rem; cursor: pointer; }
+.demo-small:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.demo-small:disabled { opacity: .45; cursor: default; }
+
+/* Ventana de los juegos que todavía no tienen página */
+.demo-open { overflow: hidden; }
+.demo-dialog { width: min(960px, 100vw - 24px); max-width: none; max-height: calc(100dvh - 24px); overflow: auto; padding: 16px clamp(14px, 3vw, 28px) 20px; border: 0; border-radius: var(--radius); background: var(--bg); color: var(--fg); }
+.demo-dialog::backdrop { background: rgba(3, 5, 14, .86); }
+.demo-dialog .demo { max-width: min(100%, calc(60dvh * var(--demo-ratio, 1.78))); }
+.demo-close { display: block; margin-left: auto; }
+.demo-dialog.is-hex { --bg: #1b2128; --fg: #f2efe2; --muted: #b9bcb4; --line: rgba(242, 239, 226, .24); --surface: #2a323b; --accent: #ffc247; --accent-ink: #1b1405; }
+.demo-dialog.is-cats { --bg: #5e1628; --fg: #fff3d9; --muted: #eac9b4; --line: rgba(255, 243, 217, .28); --surface: #7a1f35; --accent: #ffc95c; --accent-ink: #3a1420; }
+.next-play { align-self: flex-start; padding: 10px 18px; border: 2px solid #ffc95c; border-radius: 999px; background: #ffc95c; color: #2b0f18; font-weight: 800; cursor: pointer; }
+.next-play:hover { background: #ffd98a; }
+.next-play[hidden] { display: none; }
+.next-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.next-links .next-trailer { margin-top: 0; }
+@media (max-width: 680px) {
+  .demo-cover { padding: 14px; gap: 8px; }
+  .demo-cover p { font-size: .95rem; }
+  .demo-cover .btn { min-height: 46px; padding: 0 18px; }
+}
+@media (max-width: 560px) {
+  .demo-keys { flex-basis: 100%; }
+  .demo-hint { min-height: 4.3em; }
+}
