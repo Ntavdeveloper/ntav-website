@@ -206,27 +206,16 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 /* En camino: juegos que todavía no tienen página */
 .next { margin-top: clamp(48px, 6vw, 80px); }
 .next h2 { margin-bottom: 24px; }
-.next-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.next-card { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); }
-.next-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-.next-body { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 20px 22px 22px; }
-.next-body h3 { font-size: 1.5rem; font-weight: 900; line-height: 1.05; }
-.next-body p { font-size: 1rem; line-height: 1.5; }
-.next-stage { margin-top: auto; padding-top: 6px; font-size: .88rem; font-weight: 700; }
-/* Abre el tráiler en grande; sin JS, el enlace lleva al video */
-.next-trailer { align-self: flex-start; margin-top: 4px; padding: 10px 18px; border: 2px solid currentColor; border-radius: 999px; font-weight: 800; text-decoration: none; }
-.next-trailer:hover { background: color-mix(in srgb, currentColor 14%, transparent); }
-.next-hex { background: #1b2128; color: #f2efe2; }
-/* Logo en pixel art: 128x183 es su tamaño nativo, solo ampliar por enteros */
-.next-hex .hex-logo { display: block; width: 128px; height: 183px; margin-top: -132px; aspect-ratio: auto; object-fit: fill; image-rendering: pixelated; filter: drop-shadow(0 0 10px #0b0e14) drop-shadow(0 0 10px #0b0e14); }
-.next-hex .next-stage { color: #ffc247; }
-.next-cats { background: #7a1f35; color: #fff3d9; }
-/* Fondo partido en dos bandos, como el icono del juego */
-.cats-logo { display: grid; place-items: center; aspect-ratio: 16 / 9; background: linear-gradient(90deg, #ffce4f 50%, #19a89f 50%); }
-.next-cats .cats-logo img { width: 66%; height: auto; aspect-ratio: auto; object-fit: contain; }
-.next-cats .next-stage { color: #ffc95c; }
+.next-card { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); overflow: hidden; border-radius: var(--radius); background: #371a3a; color: #ffedd8; }
+.next-card + .next-card { margin-top: 24px; }
+.next-card img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.next-body { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 28px clamp(22px, 3vw, 40px); }
+.next-body h3 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); font-weight: 900; line-height: 1.05; color: #ff9d4d; }
+.next-body p { font-size: 1rem; line-height: 1.55; }
+.next-stage { font-size: .92rem; font-weight: 700; color: #ffc98f; }
 @media (max-width: 900px) {
-  .next-list { grid-template-columns: 1fr; }
+  .next-card { grid-template-columns: 1fr; }
+  .next-card img { height: auto; }
 }
 
 /* Estudio y contacto, lado a lado */
@@ -259,7 +248,12 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .game-hero-copy .lead { font-size: clamp(1.05rem, 1.4vw, 1.18rem); color: var(--fg); opacity: .88; max-width: 46ch; }
 .game-facts { display: flex; flex-wrap: wrap; gap: 6px 20px; color: var(--muted); font-size: .93rem; font-weight: 600; padding: 0; margin: 0; list-style: none; }
 .hero-media { border-radius: var(--radius); overflow: hidden; background: #000; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .7); border: 1px solid var(--line); }
-.hero-media video, .hero-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.hero-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+/* El tráiler se ve en YouTube: portada con enlace */
+.hero-trailer { display: block; text-decoration: none; color: #f4f1ea; }
+.trailer-go { display: flex; align-items: center; gap: 12px; padding: 14px 18px; font-weight: 700; line-height: 1.25; background: #12141c; }
+.trailer-go::before { content: ""; flex: none; width: 34px; height: 24px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 24'%3E%3Crect width='34' height='24' rx='7' fill='%23e0002b'/%3E%3Cpath d='M14 7v10l9-5z' fill='%23fff'/%3E%3C/svg%3E"); }
+.hero-trailer:hover .trailer-go, .hero-trailer:focus-visible .trailer-go { text-decoration: underline; text-underline-offset: 4px; }
 .volly-title img { width: min(400px, 100%); }
 .oms-title { display: grid; gap: 14px; }
 .oms-title .oms-logo img { width: 64px; height: 64px; }
@@ -290,7 +284,6 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .lightbox .phone { width: min(420px, 86vw, 50svh); margin: auto; }
 .lightbox .phone img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 20px; }
 .lightbox.wide .phone { width: min(1100px, 88vw, 150svh); }
-.lightbox video { width: min(1280px, 94vw, 150svh); aspect-ratio: 16 / 9; border-radius: 12px; background: #000; }
 .lightbox.wide .phone img { aspect-ratio: 16 / 9; border-radius: 12px; }
 .lightbox-close, .lightbox-nav { position: fixed; background: #fff; color: #0d1838; border: 0; border-radius: 10px; font-weight: 700; cursor: pointer; }
 .lightbox-close { top: 18px; right: 18px; padding: 10px 16px; }
@@ -402,6 +395,29 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .verdant-title img { width: 300px; height: 96px; image-rendering: pixelated; }
 @media (min-width: 1120px) { .verdant-title img { width: 450px; height: 144px; } }
 
+.theme-hex {
+  color-scheme: dark;
+  --bg: #1b2128; --fg: #f2efe2; --muted: #b9bcb4; --line: rgba(242, 239, 226, .2);
+  --surface: #2a323b; --accent: #ffc247; --accent-ink: #1b1405; --link: #ffc247;
+  --hero: #1d3440;
+  --display-wdth: 100; --display-wght: 850;
+}
+.theme-hex .site-header, .theme-hex .nav { background: #1d3440; }
+/* Pixel art: 128x183 nativo, solo por enteros */
+.hex-title img { width: 128px; height: 183px; image-rendering: pixelated; }
+
+.theme-cats {
+  color-scheme: dark;
+  --bg: #5e1628; --fg: #fff3d9; --muted: #eac9b4; --line: rgba(255, 243, 217, .24);
+  --surface: #7a1f35; --accent: #ffc95c; --accent-ink: #3a1420; --link: #ffc95c;
+  --hero: #0f5f5b;
+  --display-wdth: 100; --display-wght: 850;
+}
+/* La portada es el verde de los ratones y el resto, el granate de los gatos */
+.theme-cats .site-header, .theme-cats .nav { background: #0f5f5b; }
+.theme-cats .site-header, .theme-cats .game-hero { --muted: #cfe6da; }
+.cats-title img { width: min(320px, 72vw); height: auto; }
+
 /* Texto junto a capturas */
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(32px, 5vw, 72px); align-items: center; }
 .split-copy { display: grid; gap: 16px; }
@@ -415,6 +431,9 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .roster { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; list-style: none; max-width: 62rem; font-size: clamp(1.15rem, 2vw, 1.5rem); font-weight: 700; line-height: 1.35; }
 .theme-volly .roster { font-style: italic; font-weight: 800; font-variation-settings: 'wdth' 75; }
 .theme-volly .roster li:nth-child(-n+3) { color: var(--accent); }
+
+.roster-title { margin: 0 0 8px; color: var(--accent); }
+.roster + .roster-title { margin-top: 26px; }
 
 /* Capítulos: aquí el número sí es el orden de la historia */
 .chapters { counter-reset: cap; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(5, auto); grid-auto-flow: column; gap: 0 48px; margin: 0; padding: 0; list-style: none; }
@@ -436,24 +455,26 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: 0; font-variation-set
 .faq summary { padding: 16px 0; font-weight: 700; cursor: pointer; }
 .faq details p { padding: 0 0 18px; color: var(--muted); max-width: 64ch; }
 
-/* Inicio: dos tarjetas grandes y tres debajo */
+/* Inicio: dos tarjetas grandes, tres medianas y otras dos grandes */
 .card-verdant { background: #27663e; color: #fff4dc; }
 .card-verdant .card-go { color: #fcd962; }
 .card-verdant .game-card-logo img { width: 150px; height: 48px; image-rendering: pixelated; }
+.card-hex { background: #1b2128; color: #f2efe2; box-shadow: inset 0 0 0 1px rgba(242, 239, 226, .14); }
+.card-hex .card-go { color: #ffc247; }
+.card-cats { background: #7a1f35; color: #fff3d9; }
+.card-cats .card-go { color: #ffc95c; }
+/* Logos altos: asoman por encima de la captura */
+.card-hex .game-card-logo, .card-cats .game-card-logo { position: relative; height: 72px; align-items: flex-end; }
+.card-hex .game-card-logo img { width: 128px; height: 183px; image-rendering: pixelated; filter: drop-shadow(0 0 10px #0b0e14) drop-shadow(0 0 10px #0b0e14); }
+.card-cats .game-card-logo img { width: 208px; height: auto; filter: drop-shadow(0 4px 10px rgba(40, 6, 16, .55)); }
 @media (min-width: 1001px) {
   .games { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .game-card { grid-column: span 2; }
-  .game-card:nth-child(-n+2) { grid-column: span 3; }
+  .game-card:nth-child(-n+2), .game-card:nth-child(n+6) { grid-column: span 3; }
 }
 @media (min-width: 681px) and (max-width: 1000px) {
   .game-card:last-child { grid-column: 1 / -1; }
 }
-
-/* En camino: detalles de cada juego */
-.next-facts { margin: 6px 0 10px; }
-.next-facts div { padding: 10px 0; border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
-.next-facts dt { font-weight: 800; }
-.next-facts dd { margin: 2px 0 0; font-size: .97rem; line-height: 1.5; opacity: .88; }
 
 @media (max-width: 1000px) {
   .split { grid-template-columns: 1fr; }

@@ -8,13 +8,13 @@
 <meta name="description" content="VERDANT: suelta plantas en un frasco, une dos iguales para que crezcan y devuelve la vida a un viejo invernadero. Puzle en pixel art para Android.">
 <meta property="og:title" content="VERDANT">
 <meta property="og:description" content="Une plantas iguales y devuelve la vida a un viejo invernadero. Un juego de NTAV.">
-<meta property="og:image" content="assets/shots/verdant/card.webp?v=12">
+<meta property="og:image" content="assets/shots/verdant/card.webp?v=14">
 <link rel="icon" href="assets/logos/verdant-icono.png?v=10" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=13">
-<link rel="stylesheet" href="assets/demos/demos.css?v=13">
+<link rel="stylesheet" href="assets/site.css?v=14">
+<link rel="stylesheet" href="assets/demos/demos.css?v=14">
 </head>
 <body class="theme-verdant">
 
@@ -24,7 +24,7 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
       <a href="#demo">Minidemo</a>
-      <a href="#trailer">Tráiler</a>
+      <a href="https://www.youtube.com/@Ntavgames/videos" target="_blank" rel="noopener noreferrer">Tráiler</a>
       <a href="#juego">El juego</a>
       <a href="#aventura">Aventura</a>
       <a href="#modos">Modos</a>
@@ -44,17 +44,15 @@
           <h1 class="verdant-title"><img src="assets/logos/verdant.png?v=10" alt="VERDANT" width="150" height="48"></h1>
           <p class="lead">Suelta plantas en un frasco, une dos iguales y mira cómo crecen. Con cada una devuelves la vida al viejo invernadero de Nona, habitación por habitación.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="#demo">Jugar la minidemo</a>
-            <a class="btn" href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">Seguirlo en TikTok</a>
+            <a class="btn btn-primary" href="#descarga">Descargar para Android</a>
+            <a class="btn" href="#demo">Jugar la minidemo</a>
           </div>
-          <ul class="game-facts"><li>Puzle</li><li>Pixel art</li><li>Sin conexión ni anuncios</li><li>Versión 1.0.0 en pruebas</li></ul>
+          <ul class="game-facts"><li>Puzle</li><li>Pixel art</li><li>Sin conexión ni anuncios</li><li>Versión 1.0.1 en pruebas</li></ul>
         </div>
-        <div class="hero-media" id="trailer">
-          <video controls playsinline preload="none" poster="assets/video/verdant-trailer-16x9.webp?v=11" width="1280" height="720" aria-label="Tráiler de VERDANT">
-            <source src="assets/video/verdant-trailer-16x9.mp4?v=11" type="video/mp4">
-            Tu navegador no puede reproducir el video. <a href="assets/video/verdant-trailer-16x9.mp4?v=11">Descárgalo aquí</a>.
-          </video>
-        </div>
+        <a class="hero-media hero-trailer" id="trailer" href="https://www.youtube.com/@Ntavgames/videos" target="_blank" rel="noopener noreferrer">
+          <img src="assets/video/verdant-trailer-16x9.webp?v=14" alt="" width="1280" height="720">
+          <span class="trailer-go">Ver el tráiler de VERDANT en YouTube</span>
+        </a>
       </div>
     </div>
   </section>
@@ -62,7 +60,7 @@
   <div class="container">
     <section class="section" id="demo">
       <div class="section-title"><h2>Pruébalo aquí</h2><p>Un frasco pequeño, hecho para esta página: une plantas iguales hasta que salga una flor.</p></div>
-      <div data-demo="verdant"><noscript>La minidemo necesita JavaScript.</noscript></div>
+      <div data-demo="verdant" data-link="#descarga" data-link-text="Descargar el juego"><noscript>La minidemo necesita JavaScript.</noscript></div>
     </section>
     <section class="section" id="juego">
       <div class="section-title"><h2>Cómo se juega</h2><p>Dos plantas iguales que se tocan se convierten en la siguiente. Lo difícil es que quepan todas.</p></div>
@@ -81,8 +79,8 @@
       <div class="split">
         <div class="split-copy"><h2>El invernadero de Nona</h2><p>Nona lo plantó hace cincuenta años y una plaga lo dejó vacío. Tú lo recuperas en 100 niveles repartidos en diez salas, con la ayuda de Tilo, Bru, Moho y Luma.</p><p>Cada sala tiene su propia regla, su capítulo de la historia y una plaga esperando al final.</p></div>
         <div class="split-media">
-          <button class="shot" type="button"><img src="assets/shots/verdant/aventura.webp?v=12" alt="Mapa de la aventura con niveles por un tronco" loading="lazy" width="810" height="1440"><span class="cap">Mapa de la aventura</span></button>
-          <button class="shot" type="button"><img src="assets/shots/verdant/historia.webp?v=12" alt="Bru, una abeja, habla en el Bosque de Lluvia" loading="lazy" width="810" height="1440"><span class="cap">Bru</span></button>
+          <button class="shot" type="button"><img src="assets/shots/verdant/aventura.webp?v=14" alt="Mapa de la aventura con niveles por un tronco" loading="lazy" width="540" height="960"><span class="cap">Mapa de la aventura</span></button>
+          <button class="shot" type="button"><img src="assets/shots/verdant/historia.webp?v=14" alt="Bru, una abeja, habla en el Patio Nevado" loading="lazy" width="540" height="960"><span class="cap">Bru</span></button>
         </div>
       </div>
     </section>
@@ -94,8 +92,8 @@
       <div class="split split-flip">
         <div class="split-copy"><h2>Plagas con mal genio</h2><p>El Pulgón Glotón, el Escarabajo Real, la Oruga Sinfín, el Hongo de Piedra o la Zarza Vieja se meten en tu frasco y estorban.</p><p>Solo les duele lo que unes dentro de la franja roja, así que hay que llevar la jugada hasta ellas.</p></div>
         <div class="split-media">
-          <button class="shot" type="button"><img src="assets/shots/verdant/plaga.webp?v=12" alt="Combate contra la Zarza Vieja dentro del frasco" loading="lazy" width="810" height="1440"><span class="cap">Zarza Vieja</span></button>
-          <button class="shot" type="button"><img src="assets/shots/verdant/lluvia.webp?v=12" alt="Partida bajo una lluvia de rocío" loading="lazy" width="810" height="1440"><span class="cap">Lluvia de rocío</span></button>
+          <button class="shot" type="button"><img src="assets/shots/verdant/plaga.webp?v=14" alt="Combate contra el Pulgón Glotón dentro del frasco" loading="lazy" width="540" height="960"><span class="cap">Pulgón Glotón</span></button>
+          <button class="shot" type="button"><img src="assets/shots/verdant/lluvia.webp?v=14" alt="Partida en el Bosque de Lluvia" loading="lazy" width="540" height="960"><span class="cap">Bosque de Lluvia</span></button>
         </div>
       </div>
     </section>
@@ -123,11 +121,12 @@
     <section class="section" id="capturas">
       <div class="section-title"><h2>Capturas</h2><p>Son del juego real. Toca una para verla en grande.</p></div>
       <div class="gallery">
-        <button class="shot" type="button"><img src="assets/shots/verdant/menu.webp?v=12" alt="Menú principal con el invernadero en invierno" loading="lazy" width="810" height="1440"><span class="cap">Menú</span></button>
-        <button class="shot" type="button"><img src="assets/shots/verdant/jardin.webp?v=12" alt="Jardín decorado con plantas y bancos" loading="lazy" width="810" height="1440"><span class="cap">Tu jardín</span></button>
-        <button class="shot" type="button"><img src="assets/shots/verdant/partida-libre.webp?v=12" alt="Selección de familia y frasco" loading="lazy" width="810" height="1440"><span class="cap">Partida libre</span></button>
-        <button class="shot" type="button"><img src="assets/shots/verdant/nivel-superado.webp?v=12" alt="Nivel superado con tres estrellas" loading="lazy" width="810" height="1440"><span class="cap">Nivel superado</span></button>
-        <button class="shot" type="button"><img src="assets/shots/verdant/casi.webp?v=12" alt="Pantalla que muestra lo cerca que quedaste" loading="lazy" width="540" height="960"><span class="cap">Casi lo logras</span></button>
+        <button class="shot" type="button"><img src="assets/shots/verdant/menu.webp?v=14" alt="Menú principal con el invernadero en invierno" loading="lazy" width="540" height="960"><span class="cap">Menú</span></button>
+        <button class="shot" type="button"><img src="assets/shots/verdant/jardin.webp?v=14" alt="Jardín decorado con plantas y bancos" loading="lazy" width="540" height="960"><span class="cap">Tu jardín</span></button>
+        <button class="shot" type="button"><img src="assets/shots/verdant/partida-libre.webp?v=14" alt="Selección de familia y frasco" loading="lazy" width="540" height="960"><span class="cap">Partida libre</span></button>
+        <button class="shot" type="button"><img src="assets/shots/verdant/volcan.webp?v=14" alt="Nivel en la Ladera del Volcán con hongos" loading="lazy" width="540" height="960"><span class="cap">Ladera del Volcán</span></button>
+        <button class="shot" type="button"><img src="assets/shots/verdant/nivel-superado.webp?v=14" alt="Nivel superado con tres estrellas" loading="lazy" width="540" height="960"><span class="cap">Nivel superado</span></button>
+        <button class="shot" type="button"><img src="assets/shots/verdant/casi.webp?v=14" alt="Pantalla que muestra lo cerca que quedaste" loading="lazy" width="540" height="960"><span class="cap">Sin piezas</span></button>
       </div>
     </section>
     <section class="section">
@@ -136,18 +135,28 @@
         <details><summary>¿Tiene anuncios o compras?</summary><p>No, ninguno de los dos.</p></details>
         <details><summary>¿Necesita internet?</summary><p>No. Todo funciona sin conexión, también los duelos: el código se manda por donde quieras.</p></details>
         <details><summary>¿En qué idiomas está?</summary><p>Español, inglés y portugués.</p></details>
-        <details><summary>¿Cuándo sale?</summary><p>Todavía no tiene fecha. Está en pruebas y lo contaremos aquí y en TikTok.</p></details>
+        <details><summary>¿Cuándo sale?</summary><p>Todavía no tiene fecha. Puedes instalar la versión de prueba desde aquí, y cuando se publique lo contaremos aquí y en TikTok.</p></details>
       </div>
     </section>
-    <section class="section">
+    <section class="section" id="descarga">
       <div class="download">
         <div>
-          <h2>El invernadero está casi listo</h2>
-          <p>VERDANT ya se juega de principio a fin en Android. Lo estamos probando antes de publicarlo.</p>
+          <h2>Prueba VERDANT en tu Android</h2>
+          <p>Ya se juega de principio a fin. Es gratis, sin anuncios ni compras, y lo estamos probando antes de publicarlo.</p>
+          <p>Si algo falla o se te ocurre algo, escríbenos a <a class="text-link" href="mailto:ntav.games@gmail.com?subject=VERDANT">ntav.games@gmail.com</a>.</p>
         </div>
         <div class="download-side">
-          <a class="btn btn-primary" href="mailto:ntav.games@gmail.com?subject=VERDANT">Escribirnos sobre el juego</a>
-          <p class="note">Todavía no hay descarga pública.</p>
+          <a class="btn btn-primary" href="https://github.com/Ntavdeveloper/ntav-website/releases/download/juegos-v4/VERDANT_1.0.1_prueba.apk" download rel="noopener"><span>Descargar APK</span><span class="btn-sub">52 MB</span></a>
+          <p class="note">Android 7 o posterior, versión 1.0.1 de prueba.</p>
+          <details class="install-guide">
+            <summary>Cómo instalarlo</summary>
+            <ol>
+              <li>Descarga el archivo <strong>.apk</strong> desde tu celular Android.</li>
+              <li>Ábrelo desde las descargas. Si Android lo pide, permite <strong>instalar apps desconocidas</strong> para tu navegador.</li>
+              <li>Pulsa <strong>Instalar</strong> y abre el juego.</li>
+              <li>Cuando salga en Google Play, desinstala esta versión antes de instalar la oficial.</li>
+            </ol>
+          </details>
         </div>
       </div>
     </section>
@@ -156,9 +165,9 @@
 
 <footer class="container footer">
   <span>© <span data-year>2026</span> NTAV</span>
-  <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="world-volley.html">WORLD VOLLEY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+  <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="world-volley.html">WORLD VOLLEY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="lead-and-hex.html">Lead &amp; Hex</a><a href="zarpas-y-migas.html">Zarpas y Migas</a><a href="https://www.youtube.com/@Ntavgames/videos" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js?v=13" defer></script>
-<script src="assets/demos/base.js?v=13" defer></script>
+<script src="assets/site.js?v=14" defer></script>
+<script src="assets/demos/base.js?v=14" defer></script>
 </body>
 </html>
