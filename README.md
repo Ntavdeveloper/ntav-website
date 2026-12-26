@@ -17,7 +17,7 @@ Supabase → Table Editor → `comments` → marcar `approved`.
 La URL y la clave `publishable` están al inicio de `assets/site.js` (son públicas por diseño; la seguridad la dan las reglas de `setup.sql`). Nunca pongas aquí la clave `secret` ni `service_role`.
 
 ## Descargas (APK)
-Los APK de prueba están en la Release `juegos-v4` de este repo y los botones de `#descarga` apuntan a ellos: VOLLY 1.6.1, WORLD VOLLEY 2.2, ONE MORE STAR 1.0.10, NEON GRIND 0.3.0 (25 de diciembre de 2026), VERDANT 1.0.1, Lead & Hex 1.6 beta y Zarpas y Migas 1.7.0.
+Los APK de prueba están en la Release `juegos-v4` de este repo y los botones de `#descarga` apuntan a ellos: VOLLY 1.6.1, WORLD VOLLEY 2.3, ONE MORE STAR 1.0.10, NEON GRIND 0.3.0 (25 de diciembre de 2026), VERDANT 1.0.1, Lead & Hex 1.6 beta y Zarpas y Migas 1.7.0.
 Para actualizar un APK: sube el nuevo archivo a la Release (o crea una nueva) y cambia el enlace en la página del juego.
 Cuando el juego salga en Google Play, activa el botón "Google Play" (quita `aria-disabled` y pon el enlace de la tienda).
 
