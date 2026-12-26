@@ -13,7 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=12">
+<link rel="stylesheet" href="assets/site.css?v=13">
+<link rel="stylesheet" href="assets/demos/demos.css?v=13">
 </head>
 <body class="theme-ng">
 
@@ -22,6 +23,7 @@
     <a class="brand" href="index.html" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg?v=4" alt=""><span>NTAV</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
+      <a href="#demo">Minidemo</a>
       <a href="#trailer">Tráiler</a>
       <a href="#juego">El juego</a>
       <a href="#trucos">Trucos</a>
@@ -43,7 +45,7 @@
           <p class="lead">Un skate arcade en pixel art neón. Cruzas la ciudad de noche con un dron pegado a la espalda, encadenando trucos y grinds para que no te alcance.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#descarga">Descargar para Android</a>
-            <a class="btn" href="#capturas">Ver capturas</a>
+            <a class="btn" href="#demo">Jugar la minidemo</a>
           </div>
           <ul class="game-facts"><li>Skate arcade</li><li>Pixel art</li><li>56 mapas</li><li>Android</li></ul>
         </div>
@@ -58,6 +60,10 @@
   </section>
 
   <div class="container">
+    <section class="section" id="demo">
+      <div class="section-title"><h2>Pruébalo aquí</h2><p>Una huida de menos de un minuto, hecha para esta página: saltos, trucos, barandas y láseres.</p></div>
+      <div data-demo="neon-grind" data-link="#descarga" data-link-text="Descargar el juego"><noscript>La minidemo necesita JavaScript.</noscript></div>
+    </section>
     <section class="section" id="juego">
       <div class="section-title"><h2>Cómo se juega</h2><p>NeoCorp prohibió el skate en Ciudad Neón y te persigue con un dron. Avanzas solo; tú saltas, haces trucos y aguantas todo lo que puedas.</p></div>
       <div class="features">
@@ -154,6 +160,7 @@
   <span>© <span data-year>2026</span> NTAV</span>
   <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="world-volley.html">WORLD VOLLEY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="verdant.html">VERDANT</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js?v=12" defer></script>
+<script src="assets/site.js?v=13" defer></script>
+<script src="assets/demos/base.js?v=13" defer></script>
 </body>
 </html>

@@ -13,7 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=12">
+<link rel="stylesheet" href="assets/site.css?v=13">
+<link rel="stylesheet" href="assets/demos/demos.css?v=13">
 </head>
 <body class="theme-oms">
 
@@ -22,6 +23,7 @@
     <a class="brand" href="index.html" aria-label="NTAV, inicio"><img src="assets/logos/ntav-mark.svg?v=4" alt=""><span>NTAV</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
+      <a href="#demo">Minidemo</a>
       <a href="#trailer">Tráiler</a>
       <a href="#juego">El juego</a>
       <a href="#historia">Historia</a>
@@ -45,7 +47,7 @@
           <p class="lead">Empieza con una mirada al cielo desde la ventana de tu infancia y crece hasta convertirse en un viaje de diez capítulos por la historia de la astronomía y de una vida.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#descarga">Descargar para Android</a>
-            <a class="btn" href="#capturas">Ver capturas</a>
+            <a class="btn" href="#demo">Jugar la minidemo</a>
           </div>
           <ul class="game-facts"><li>Pixel art</li><li>Español e inglés</li><li>Se juega sin conexión</li><li>Sale en enero de 2027</li></ul>
         </div>
@@ -60,6 +62,10 @@
   </section>
 
   <div class="container">
+    <section class="section" id="demo">
+      <div class="section-title"><h2>Pruébalo aquí</h2><p>La primera noche, hecha para esta página. Dura unos dos minutos y termina con un descubrimiento.</p></div>
+      <div data-demo="one-more-star" data-link="#descarga" data-link-text="Descargar el juego"><noscript>La minidemo necesita JavaScript.</noscript></div>
+    </section>
     <section class="section" id="juego">
       <div class="section-title"><h2>Mirar el cielo, aprender de él y volver a mirar</h2><p>Tocas el cielo, reúnes datos, mejoras tus instrumentos y ves un poco más lejos. No hay prisa y no se puede perder.</p></div>
       <div class="features">
@@ -189,6 +195,7 @@
   <span>© <span data-year>2026</span> NTAV</span>
   <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="world-volley.html">WORLD VOLLEY</a><a href="neon-grind.html">NEON GRIND</a><a href="verdant.html">VERDANT</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js?v=12" defer></script>
+<script src="assets/site.js?v=13" defer></script>
+<script src="assets/demos/base.js?v=13" defer></script>
 </body>
 </html>

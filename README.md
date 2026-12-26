@@ -9,6 +9,7 @@ Sitio oficial de NTAV, estudio independiente de videojuegos. HTML, CSS y JS est�
 - `volly.html`, `one-more-star.html`: página de cada juego (tráiler, capturas, descarga, comentarios)
 - `assets/video/`: tráileres horizontales 1280x720 (`*-trailer-16x9.mp4`, H.264, `+faststart`) y su portada (`.webp`), uno por juego. Son versiones ligeras de los originales a 1080p
 - `assets/site.css`, `assets/site.js`: diseño y comportamiento compartidos
+- `assets/demos/`: las siete minidemos jugables (ver "Minidemos")
 - `assets/logos/`: logos (SVG o webp de alta resolución)
 - `assets/shots/`: capturas reales de los juegos, generadas con Godot en modo sin pantalla
 - `supabase/setup.sql`: tabla de comentarios y reglas de seguridad
@@ -33,6 +34,15 @@ Copia una de las tarjetas `.game-card` de `index.html`. La imagen de la tarjeta 
 
 ## Página de un juego
 Piezas para explicar el juego: `.features` (rasgos), `.split` (texto junto a capturas; con `gallery-wide` si son horizontales), `.facts` (lista de modos), `.roster` (nombres), `.chapters` (secuencia numerada) y `.faq`. Las capturas `.shot` de cualquiera de ellas se abren en grande.
+
+## Minidemos
+Juegos cortos hechos para la web que enseñan la mecánica de cada juego. No son recortes de los juegos reales. Cinco están en la sección `#demo` de cada página; las de Lead & Hex y Zarpas y Migas se abren en una ventana desde su tarjeta de "En camino".
+- `base.js`: lienzo, controles (ratón, dedo, teclado), pausa, sonido y pantallas de inicio y final. Cada demo se descarga cuando su sección está cerca de la pantalla.
+- `<juego>.js`: reglas y dibujo de una demo. Llama a `NTAVDemo.define(id, {...})`; `wide` y `tall` son los tamaños para ordenador y para celular. `debug()` devuelve el estado de la partida, para pruebas automáticas.
+- `demos.css`: usa los colores de la página donde está.
+- Los `.webp` son hojas con los dibujos originales de cada juego.
+
+Para poner una demo en una página: `<div data-demo="volly"></div>` y los enlaces a `demos.css` y `base.js`. Para abrirla en una ventana: un botón con `data-demo-open`, `data-demo-name` y `data-demo-theme`.
 
 ## Caché
 Todos los enlaces a `assets/` llevan `?v=N`. Si cambias una imagen, el CSS o el JS sin cambiar su nombre, sube ese número en todas las páginas para que los navegadores no muestren la versión vieja.
