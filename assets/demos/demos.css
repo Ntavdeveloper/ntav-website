@@ -27,19 +27,6 @@
 .demo-small:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
 .demo-small:disabled { opacity: .45; cursor: default; }
 
-/* Ventana de los juegos que todavía no tienen página */
-.demo-open { overflow: hidden; }
-.demo-dialog { width: min(960px, 100vw - 24px); max-width: none; max-height: calc(100dvh - 24px); overflow: auto; padding: 16px clamp(14px, 3vw, 28px) 20px; border: 0; border-radius: var(--radius); background: var(--bg); color: var(--fg); }
-.demo-dialog::backdrop { background: rgba(3, 5, 14, .86); }
-.demo-dialog .demo { max-width: min(100%, calc(60dvh * var(--demo-ratio, 1.78))); }
-.demo-close { display: block; margin-left: auto; }
-.demo-dialog.is-hex { --bg: #1b2128; --fg: #f2efe2; --muted: #b9bcb4; --line: rgba(242, 239, 226, .24); --surface: #2a323b; --accent: #ffc247; --accent-ink: #1b1405; }
-.demo-dialog.is-cats { --bg: #5e1628; --fg: #fff3d9; --muted: #eac9b4; --line: rgba(255, 243, 217, .28); --surface: #7a1f35; --accent: #ffc95c; --accent-ink: #3a1420; }
-.next-play { align-self: flex-start; padding: 10px 18px; border: 2px solid #ffc95c; border-radius: 999px; background: #ffc95c; color: #2b0f18; font-weight: 800; cursor: pointer; }
-.next-play:hover { background: #ffd98a; }
-.next-play[hidden] { display: none; }
-.next-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
-.next-links .next-trailer { margin-top: 0; }
 @media (max-width: 680px) {
   .demo-cover { padding: 14px; gap: 8px; }
   .demo-cover p { font-size: .95rem; }

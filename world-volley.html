@@ -8,13 +8,13 @@
 <meta name="description" content="WORLD VOLLEY: vóley de sala seis contra seis para Android y PC. Dirige un club, juega sus partidos y llega al Mundial. 24 países, 520 clubes y carrera de entrenador.">
 <meta property="og:title" content="WORLD VOLLEY">
 <meta property="og:description" content="Dirige un club de vóley, juega sus partidos y llévalo hasta lo más alto.">
-<meta property="og:image" content="assets/shots/wv/recibir.webp?v=6">
+<meta property="og:image" content="assets/shots/wv/recibir.webp?v=14">
 <link rel="icon" href="assets/logos/ntav-mark.svg?v=4" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Pixelify+Sans:wght@500..700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=13">
-<link rel="stylesheet" href="assets/demos/demos.css?v=13">
+<link rel="stylesheet" href="assets/site.css?v=14">
+<link rel="stylesheet" href="assets/demos/demos.css?v=14">
 </head>
 <body class="theme-wv">
 
@@ -24,7 +24,7 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
     <nav class="nav" aria-label="Navegación">
       <a href="#demo">Minidemo</a>
-      <a href="#trailer">Tráiler</a>
+      <a href="https://www.youtube.com/@Ntavgames/videos" target="_blank" rel="noopener noreferrer">Tráiler</a>
       <a href="#juego">El juego</a>
       <a href="#carrera">Carrera</a>
       <a href="#capturas">Capturas</a>
@@ -43,17 +43,15 @@
           <h1 class="wv-title"><img src="assets/logos/world-volley.webp?v=6" alt="WORLD VOLLEY" width="999" height="443"></h1>
           <p class="lead">Vóley de sala, seis contra seis. Eliges un país, empiezas con un club de la división más baja y lo llevas hasta lo más alto, desde el banquillo y dentro de la cancha.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="#demo">Jugar la minidemo</a>
-            <a class="btn" href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">Seguirlo en TikTok</a>
+            <a class="btn btn-primary" href="#descarga">Descargar para Android</a>
+            <a class="btn" href="#demo">Jugar la minidemo</a>
           </div>
-          <ul class="game-facts"><li>Android y PC</li><li>Manager y partido</li><li>Versión 2.0 en pruebas</li></ul>
+          <ul class="game-facts"><li>Android y PC</li><li>Manager y partido</li><li>Versión 2.2 en pruebas</li></ul>
         </div>
-        <div class="hero-media" id="trailer">
-          <video controls playsinline preload="none" poster="assets/video/world-volley-trailer-16x9.webp?v=11" width="1280" height="720" aria-label="Tráiler de WORLD VOLLEY">
-            <source src="assets/video/world-volley-trailer-16x9.mp4?v=11" type="video/mp4">
-            Tu navegador no puede reproducir el video. <a href="assets/video/world-volley-trailer-16x9.mp4?v=11">Descárgalo aquí</a>.
-          </video>
-        </div>
+        <a class="hero-media hero-trailer" id="trailer" href="https://www.youtube.com/@Ntavgames/videos" target="_blank" rel="noopener noreferrer">
+          <img src="assets/video/world-volley-trailer-16x9.webp?v=14" alt="" width="1280" height="720">
+          <span class="trailer-go">Ver el tráiler de WORLD VOLLEY en YouTube</span>
+        </a>
       </div>
     </div>
   </section>
@@ -61,7 +59,7 @@
   <div class="container">
     <section class="section" id="demo">
       <div class="section-title"><h2>Pruébalo aquí</h2><p>Un set corto, hecho para esta página: sacas, recibes, eliges quién remata y dónde cae el balón.</p></div>
-      <div data-demo="world-volley"><noscript>La minidemo necesita JavaScript.</noscript></div>
+      <div data-demo="world-volley" data-link="#descarga" data-link-text="Descargar el juego"><noscript>La minidemo necesita JavaScript.</noscript></div>
     </section>
     <section class="section" id="juego">
       <div class="section-title"><h2>Diriges el club y juegas el partido</h2><p>Entre semana eres quien entrena, ficha y da la cara ante la prensa. El día del partido, tú decides cada balón importante.</p></div>
@@ -76,7 +74,7 @@
       <div class="split gallery-wide">
         <div class="split-copy"><h2>La pausa también se juega</h2><p>Pide tiempo, cambia el sistema, ajusta el saque o mete a alguien fresco. El juego te avisa cuando el rival ya te leyó.</p><p>Al terminar tienes las estadísticas de cada jugador y la repetición de la mejor jugada.</p></div>
         <div class="split-media">
-          <button class="shot" type="button"><img src="assets/shots/wv/pausa-tactica.webp?v=12" alt="Opciones de táctica durante el tiempo muerto" loading="lazy" width="1280" height="720"><span class="cap">Táctica en la pausa</span></button>
+          <button class="shot" type="button"><img src="assets/shots/wv/pausa-tactica.webp?v=14" alt="Opciones de táctica durante el tiempo muerto" loading="lazy" width="1280" height="720"><span class="cap">Táctica en la pausa</span></button>
         </div>
       </div>
     </section>
@@ -97,30 +95,30 @@
       <div class="split split-flip gallery-wide">
         <div class="split-copy"><h2>Un mundo inventado, entero</h2><p>24 países, 520 clubes y 7.280 jugadores, todos inventados, con sus propias ligas y calendarios. Puedes empezar en la división más baja de cualquiera.</p><p>Si quieres otros nombres, el editor te deja cambiar clubes, escudos y colores, y compartir tu liga con un código.</p></div>
         <div class="split-media">
-          <button class="shot" type="button"><img src="assets/shots/wv/editor-ligas.webp?v=12" alt="Editor de ligas con nombres, escudos y colores" loading="lazy" width="1280" height="720"><span class="cap">Editor de ligas</span></button>
+          <button class="shot" type="button"><img src="assets/shots/wv/editor-ligas.webp?v=14" alt="Editor de ligas con nombres, escudos y colores" loading="lazy" width="1280" height="720"><span class="cap">Editor de ligas</span></button>
         </div>
       </div>
     </section>
     <section class="section" id="capturas">
       <div class="section-title"><h2>Capturas</h2><p>Son del juego real. Toca una para verla en grande.</p></div>
       <div class="gallery gallery-wide">
-        <button class="shot" type="button"><img src="assets/shots/wv/tutorial.webp?v=12" alt="Tutorial interactivo dentro de un partido" loading="lazy" width="1280" height="720"><span class="cap">Tutorial</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/vs.webp?v=6" alt="Presentación del partido entre dos clubes" loading="lazy" width="1280" height="720"><span class="cap">Presentación</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/punto.webp?v=6" alt="Punto conseguido" loading="lazy" width="1280" height="720"><span class="cap">¡Punto!</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/inicio.webp?v=6" alt="Centro del club con el próximo partido" loading="lazy" width="1280" height="720"><span class="cap">Tu club</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/plantilla.webp?v=6" alt="Plantilla colocada sobre la cancha" loading="lazy" width="1280" height="720"><span class="cap">Plantilla</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/fichajes.webp?v=6" alt="Mercado de fichajes" loading="lazy" width="1280" height="720"><span class="cap">Fichajes</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/noticias.webp?v=6" alt="Portada del periódico El Remate" loading="lazy" width="1280" height="720"><span class="cap">El Remate</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/previa.webp?v=6" alt="Alineación, tácticas e informe del rival" loading="lazy" width="1280" height="720"><span class="cap">Previa del partido</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/selecciones.webp?v=6" alt="Ranking de selecciones y convocatoria" loading="lazy" width="1280" height="720"><span class="cap">Selecciones</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/playa.webp?v=6" alt="Partido de vóley playa dos contra dos" loading="lazy" width="1280" height="720"><span class="cap">Vóley playa</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/mapa.webp?v=6" alt="Mapa del mundo para elegir país" loading="lazy" width="1280" height="720"><span class="cap">Elige tu país</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/modos.webp?v=6" alt="Modos de juego" loading="lazy" width="1280" height="720"><span class="cap">Modos de juego</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/negociar.webp?v=12" alt="Negociando el fichaje de un jugador" loading="lazy" width="1280" height="720"><span class="cap">Negociación</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/jugador.webp?v=12" alt="Ficha de un jugador por observar" loading="lazy" width="1280" height="720"><span class="cap">Ficha de jugador</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/rueda-de-prensa.webp?v=12" alt="Rueda de prensa con tres respuestas posibles" loading="lazy" width="1280" height="720"><span class="cap">Rueda de prensa</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/ofertas.webp?v=12" alt="Ofertas de trabajo de otros clubes y de una selección" loading="lazy" width="1280" height="720"><span class="cap">Ofertas de trabajo</span></button>
-        <button class="shot" type="button"><img src="assets/shots/wv/final.webp?v=12" alt="Estadísticas al terminar un partido" loading="lazy" width="1280" height="720"><span class="cap">Final del partido</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/tutorial.webp?v=14" alt="Tutorial interactivo dentro de un partido" loading="lazy" width="1280" height="720"><span class="cap">Tutorial</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/vs.webp?v=14" alt="Presentación del partido entre dos clubes" loading="lazy" width="1280" height="720"><span class="cap">Presentación</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/punto.webp?v=14" alt="Celebración de un ace de Salazar" loading="lazy" width="1280" height="720"><span class="cap">¡Ace!</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/inicio.webp?v=14" alt="Centro del club con el próximo partido" loading="lazy" width="1280" height="720"><span class="cap">Tu club</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/plantilla.webp?v=14" alt="Plantilla colocada sobre la cancha" loading="lazy" width="1280" height="720"><span class="cap">Plantilla</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/fichajes.webp?v=14" alt="Mercado de fichajes" loading="lazy" width="1280" height="720"><span class="cap">Fichajes</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/noticias.webp?v=14" alt="Portada del periódico El Remate" loading="lazy" width="1280" height="720"><span class="cap">El Remate</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/previa.webp?v=14" alt="Alineación, tácticas e informe del rival" loading="lazy" width="1280" height="720"><span class="cap">Previa del partido</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/selecciones.webp?v=14" alt="Ranking de selecciones y convocatoria" loading="lazy" width="1280" height="720"><span class="cap">Selecciones</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/playa.webp?v=14" alt="Partido de vóley playa dos contra dos" loading="lazy" width="1280" height="720"><span class="cap">Vóley playa</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/mapa.webp?v=14" alt="Mapa del mundo para elegir país" loading="lazy" width="1280" height="720"><span class="cap">Elige tu país</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/modos.webp?v=14" alt="Modos de juego" loading="lazy" width="1280" height="720"><span class="cap">Modos de juego</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/negociar.webp?v=14" alt="Negociando el fichaje de un jugador" loading="lazy" width="1280" height="720"><span class="cap">Negociación</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/jugador.webp?v=14" alt="Ficha de un jugador por observar" loading="lazy" width="1280" height="720"><span class="cap">Ficha de jugador</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/rueda-de-prensa.webp?v=14" alt="Rueda de prensa con tres respuestas posibles" loading="lazy" width="1280" height="720"><span class="cap">Rueda de prensa</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/ofertas.webp?v=14" alt="Ofertas de trabajo de otros clubes y de una selección" loading="lazy" width="1280" height="720"><span class="cap">Ofertas de trabajo</span></button>
+        <button class="shot" type="button"><img src="assets/shots/wv/final.webp?v=14" alt="Estadísticas al terminar un partido" loading="lazy" width="1280" height="720"><span class="cap">Final del partido</span></button>
       </div>
     </section>
     <section class="section">
@@ -133,15 +131,25 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="descarga">
       <div class="download">
         <div>
-          <h2>Se está preparando para salir</h2>
-          <p>WORLD VOLLEY ya se juega de principio a fin. Estamos puliendo la versión de prueba antes de llevarla a Google Play y a PC.</p>
+          <h2>Prueba WORLD VOLLEY en tu Android</h2>
+          <p>Ya se juega de principio a fin. Es gratis mientras pulimos la versión de prueba antes de llevarla a Google Play y a PC.</p>
+          <p>Si algo falla, escríbenos a <a class="text-link" href="mailto:ntav.games@gmail.com?subject=WORLD%20VOLLEY">ntav.games@gmail.com</a>.</p>
         </div>
         <div class="download-side">
-          <a class="btn btn-primary" href="mailto:ntav.games@gmail.com?subject=WORLD%20VOLLEY">Escribirnos sobre el juego</a>
-          <p class="note">Todavía no hay descarga pública.</p>
+          <a class="btn btn-primary" href="https://github.com/Ntavdeveloper/ntav-website/releases/download/juegos-v4/WorldVolley_2.2_prueba.apk" download rel="noopener"><span>Descargar APK</span><span class="btn-sub">58 MB</span></a>
+          <p class="note">Android 7 o posterior, versión 2.2 de prueba.</p>
+          <details class="install-guide">
+            <summary>Cómo instalarlo</summary>
+            <ol>
+              <li>Descarga el archivo <strong>.apk</strong> desde tu celular Android.</li>
+              <li>Ábrelo desde las descargas. Si Android lo pide, permite <strong>instalar apps desconocidas</strong> para tu navegador.</li>
+              <li>Pulsa <strong>Instalar</strong> y abre el juego.</li>
+              <li>Cuando salga en Google Play, desinstala esta versión antes de instalar la oficial.</li>
+            </ol>
+          </details>
         </div>
       </div>
     </section>
@@ -150,9 +158,9 @@
 
 <footer class="container footer">
   <span>© <span data-year>2026</span> NTAV</span>
-  <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="verdant.html">VERDANT</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+  <div class="footer-links"><a href="index.html">Inicio</a><a href="volly.html">VOLLY</a><a href="one-more-star.html">ONE MORE STAR</a><a href="neon-grind.html">NEON GRIND</a><a href="verdant.html">VERDANT</a><a href="lead-and-hex.html">Lead &amp; Hex</a><a href="zarpas-y-migas.html">Zarpas y Migas</a><a href="https://www.youtube.com/@Ntavgames/videos" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.tiktok.com/@ntavdeveloper" target="_blank" rel="noopener noreferrer">TikTok</a></div>
 </footer>
-<script src="assets/site.js?v=13" defer></script>
-<script src="assets/demos/base.js?v=13" defer></script>
+<script src="assets/site.js?v=14" defer></script>
+<script src="assets/demos/base.js?v=14" defer></script>
 </body>
 </html>

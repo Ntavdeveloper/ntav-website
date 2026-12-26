@@ -4,7 +4,7 @@ NTAVDemo.define('zarpas-y-migas', {
   name: 'Zarpas y Migas',
   goal: 'Defiende la casa durante tres rondas. Elige bando: cada uno se coloca al revés.',
   intro: 'Los gatos rinden más separados. Los ratones, más juntos. Colócalos junto al camino y para la oleada.',
-  outro: 'El juego tiene dos campañas de ocho mapas, diez tropas con mejoras, héroes y jefes.',
+  outro: 'El juego tiene dos campañas de quince mapas, treinta tropas con mejoras, héroes y jefes.',
   keys: 'Elige una tropa y haz clic en el mapa. Teclado: 1, 2, 3, flechas y espacio.',
   touch: 'Elige una tropa abajo y toca el mapa para colocarla.',
   images: ['zm.webp'],

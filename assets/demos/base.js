@@ -213,7 +213,6 @@
       if (link) {
         const a = el('a', 'btn', link[0]);
         a.href = link[1];
-        a.addEventListener('click', () => this.root.closest('dialog')?.close());
         row.append(a);
       }
       if (row.children.length) c.append(row);
@@ -418,30 +417,4 @@
   window.NTAVDemo = { define, instances };
 
   document.querySelectorAll('[data-demo]').forEach(mount);
-
-  /* En el inicio, los juegos sin página abren su minidemo en una ventana */
-  document.querySelectorAll('[data-demo-open]').forEach(btn => {
-    let dlg = null;
-    btn.hidden = false;
-    btn.addEventListener('click', () => {
-      if (!dlg) {
-        dlg = el('dialog', 'demo-dialog ' + (btn.dataset.demoTheme || ''));
-        const name = btn.dataset.demoName;
-        dlg.setAttribute('aria-label', 'Minidemo de ' + name);
-        const close = el('button', 'demo-small demo-close', 'Cerrar');
-        close.type = 'button';
-        close.addEventListener('click', () => dlg.close());
-        const box = el('div');
-        box.dataset.demo = btn.dataset.demoOpen;
-        dlg.append(close, box);
-        document.body.append(dlg);
-        const demo = mount(box);
-        // Escape pausa la partida; si no se está jugando, cierra la ventana
-        dlg.addEventListener('cancel', e => { if (demo.state === 'play') { e.preventDefault(); demo.pause(); } });
-        dlg.addEventListener('close', () => { demo.pause(); document.documentElement.classList.remove('demo-open'); });
-      }
-      document.documentElement.classList.add('demo-open');
-      dlg.showModal();
-    });
-  });
 })();
